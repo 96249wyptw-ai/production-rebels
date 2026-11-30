@@ -10,6 +10,12 @@
 <meta property="og:title" content="Production Rebels – Vom Prototyp zur Serie" />
 <meta property="og:description" content="Von der Idee zur Produktionsreife: Planen, Testen, Produzieren, Launchen, Vermarkten." />
 <meta property="og:url" content="https://production-rebels.com/" />
+<meta property="og:image" content="https://production-rebels.com/assets/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Production Rebels – Vom Prototyp zur Serie" />
+<meta property="og:locale" content="de_DE" />
+<meta name="twitter:card" content="summary_large_image" />
 <meta name="robots" content="max-image-preview:large" />
 <script type="application/ld+json">
 {
@@ -41,9 +47,11 @@
   ]
 }
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@700&family=Lato:wght@400;700;900&display=swap">
 <style>
+@font-face{font-family:Heebo;font-weight:700;font-style:normal;font-display:swap;src:url(assets/fonts/heebo-700.woff) format("woff")}
+@font-face{font-family:Lato;font-weight:400;font-style:normal;font-display:swap;src:url(assets/fonts/lato-400.woff) format("woff")}
+@font-face{font-family:Lato;font-weight:700;font-style:normal;font-display:swap;src:url(assets/fonts/lato-700.woff) format("woff")}
+@font-face{font-family:Lato;font-weight:900;font-style:normal;font-display:swap;src:url(assets/fonts/lato-900.woff) format("woff")}
 :root{--bg:#fff;--ink:#000;--muted:#444;--soft:#f4eefb;--card:#fff;--line:#e6dff0;--purple:#b94ce8;--shadow:0 60px 90px rgba(0,0,0,.08);--wrap:1180px;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 :root:not([data-theme="light"]){}
@@ -95,6 +103,20 @@ nav a.btn{padding:9px 20px}nav a.btn:hover{color:var(--bg)}
 .card h4{font-family:Heebo,sans-serif;font-size:19px;margin-top:16px}
 .cust{text-align:center;padding:34px 24px}.cust h3{font-size:clamp(22px,2.6vw,30px)}.cust p{margin-top:4px}
 .ev{list-style:none;margin-top:10px}.ev li{border-bottom:1px solid var(--line);padding:8px 0;font-size:14px;line-height:1.5;color:var(--muted)}.ev li b{display:block;color:var(--ink)}.ev .d{font-weight:900;color:var(--purple);font-size:12.5px;text-transform:uppercase;letter-spacing:.4px}
+.cust{display:flex;flex-direction:column;text-align:left}.cust h3{font-size:24px}.cust .what{color:var(--ink);font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.5px;margin-top:2px}.cust .lk{margin-top:auto;padding-top:14px;font-size:14px}.cust .lk a{font-weight:700}
+.prt{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:34px;text-align:left}
+.soon{font-size:11.5px;font-weight:900;text-transform:uppercase;letter-spacing:.4px;color:var(--purple);border:1.5px solid var(--purple);border-radius:100px;padding:0 10px;white-space:nowrap}
+.fl .off{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 2px;font-weight:700;color:var(--muted)}
+.chat{max-width:620px;margin:30px auto 0;background:#fff;color:#000;border-radius:18px;padding:18px;text-align:left;box-shadow:0 20px 50px rgba(0,0,0,.18)}
+.chat .hd{display:flex;align-items:center;gap:10px;font-weight:900;font-size:15px;margin-bottom:12px}.chat .hd i{width:10px;height:10px;border-radius:50%;background:#2bb673;display:inline-block}
+.chat .bub{background:#f4eefb;border-radius:14px 14px 14px 4px;padding:10px 14px;font-size:14.5px;margin-bottom:12px;max-width:85%}
+.chat textarea,.chat input[type=text]{width:100%;border:1.5px solid #e6dff0;border-radius:14px;padding:11px 14px;font:inherit;font-size:15px;color:#000;background:#fff}
+.chat textarea{min-height:84px;resize:vertical}
+.chat .row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.chat .ok{display:flex;gap:8px;align-items:flex-start;font-size:12.5px;line-height:1.4;color:#444;margin-top:10px}.chat .ok input{margin-top:2px}
+.chat .send{display:flex;justify-content:flex-end;margin-top:12px}.chat button{background:var(--purple);color:#000;border:0;border-radius:100px;padding:12px 26px;font:inherit;font-weight:900;cursor:pointer}
+.chat .msg{font-size:14px;margin-top:10px;font-weight:700}
+@media(max-width:600px){.chat .row,.prt{grid-template-columns:1fr}}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
 .chips span{border:1.5px solid var(--line);background:var(--card);border-radius:100px;padding:6px 16px;font-size:14px;font-weight:700}
 .chips span.hot{border-color:var(--purple)}
@@ -145,6 +167,18 @@ nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);
 <p class="kicker">Netzwerk</p>
 <h2>Direkter Austausch, keine Aktenberge</h2>
 <p class="lead">Production Rebels: Wir sind ein Zusammenschluss von Unternehmen, spezialisiert auf die Unterstützung von Hardware-Gründerinnen und -Gründern. Unser Ziel: Gründerinnen und Gründern dabei helfen, ihre Hardware-Innovationen erfolgreich in den Markt zu bringen.</p>
+<form class="chat" id="chat" action="https://api.web3forms.com/submit" method="POST">
+<div class="hd"><i></i>Production Rebels</div>
+<div class="bub">Hi! Erzähl uns kurz von deiner Idee – wir melden uns.</div>
+<input type="hidden" name="access_key" value="WEB3FORMS-KEY-HIER-EINTRAGEN">
+<input type="hidden" name="subject" value="Neue Nachricht über production-rebels.com">
+<input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+<textarea name="nachricht" required placeholder="Deine Nachricht … z. B. „Ich habe einen Prototyp und suche …“" aria-label="Nachricht"></textarea>
+<div class="row"><input type="text" name="name" required placeholder="Name" aria-label="Name"><input type="text" name="kontakt" required placeholder="E-Mail oder Handynummer" aria-label="E-Mail oder Handynummer"></div>
+<label class="ok"><input type="checkbox" required> <span>Ich bin einverstanden, dass meine Angaben zur Bearbeitung der Anfrage genutzt werden. <a href="#datenschutz">Datenschutz</a></span></label>
+<div class="send"><button type="submit">Senden ➤</button></div>
+<p class="msg" id="chatmsg" aria-live="polite"></p>
+</form>
 <p style="margin-top:24px"><a class="btn" href="#kontakt">Erstgespräch vereinbaren</a></p>
 </div></section>
 
@@ -175,11 +209,12 @@ nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);
 </div></div></section>
 
 <section id="stimmen"><div class="wrap">
-<div class="center"><p class="kicker">Kunden</p><h2>Mit diesen Rebels arbeiten wir</h2></div>
-<div class="cards c3">
-<div class="card cust"><h3>Coturn</h3><p>Kunde</p></div>
-<div class="card cust"><h3>The Oater</h3><p>Kunde</p></div>
-<div class="card cust"><h3>Lymph.dot</h3><p>Kunde</p></div>
+<div class="center"><p class="kicker">Kunden</p><h2>Mit diesen Kunden arbeiten wir zusammen</h2></div>
+<div class="cards c4">
+<div class="card cust"><h3>Coturn</h3><p class="what">Mobiler Plattenspieler CT-TWO</p><p>Wir haben Coturn auf den Weg in die wiederholbare Serienqualität gebracht.</p><p class="lk"><a href="https://coturn.de/" target="_blank" rel="noopener">coturn.de →</a><br><a href="https://shop.mintmag.de/products/mint-nr-059" target="_blank" rel="noopener">Presse: MINT Nr. 59 →</a></p></div>
+<div class="card cust"><h3>The Oater</h3><p class="what">Frischer Haferdrink vor Ort</p><p>Vom Stücklistenaufbau bis zu den Sourcing-Schritten haben wir übernommen.</p><p class="lk"><a href="https://www.oater.de/" target="_blank" rel="noopener">oater.de →</a></p></div>
+<div class="card cust"><h3>LymphDot</h3><p class="what">Lymphdrainage für zu Hause</p><p>Unser neuester Kunde – kennengelernt im Digital Hub Bonn, erste Gespräche laufen.</p><p class="lk"><a href="https://lymphdot.de/" target="_blank" rel="noopener">lymphdot.de →</a></p></div>
+<div class="card cust"><h3>CUBE Systems</h3><p class="what">Mal ohne Hardware: Software-Plattformen</p><p>Sparringspartner für die Idee – und wir verbinden mit unserem Netzwerk.</p><p class="lk"><a href="https://cubesystems.io/" target="_blank" rel="noopener">cubesystems.io →</a></p></div>
 </div></div></section>
 
 <section class="panel" id="news"><div class="wrap">
@@ -200,22 +235,25 @@ nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);
 </div></div></section>
 
 <section id="fuckups"><div class="wrap split">
-<div><svg class="ele" viewBox="0 0 420 300" role="img" aria-label="Elefant im Raum"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M70 210 q-18 -60 30 -92 q40 -26 92 -18 q58 9 78 52 q16 36 2 78"/><path d="M272 132 q34 -6 40 24 q5 26 -14 40 q-12 9 -26 6"/><circle cx="120" cy="128" r="26"/><path d="M96 118 q-16 -18 -4 -34 q18 6 20 26"/><path d="M92 210 l0 44 M150 216 l0 44 M230 214 l0 44 M282 206 l0 44"/></g><circle cx="352" cy="60" r="13" fill="#EABC35"/><circle cx="384" cy="100" r="11" fill="#b94ce8"/><circle cx="344" cy="112" r="10" fill="#3b4a9e"/><path d="M318 66 l16 -14" stroke="#d94a6b" stroke-width="6" stroke-linecap="round"/></svg></div>
+<div><img class="ele onw" src="assets/img/Unbenannt-1.png" alt="Illustration: Kopf, aus dem eine Blume mit Zahnrad, Glühbirne und Stern wächst"></div>
 <div><p class="kicker">Der Elefant im Raum</p><h2>Founder Fuckups – we are talking about</h2>
 <p class="lead">Fehler passieren – in der Idee, im Prototyp, in der Serie. Wir reden offen darüber.</p>
-<ul class="fl"><li><a href="#fuckups">Fuckupnight – Vorträge &amp; Austausch <span>→</span></a></li><li><a href="#fuckups">Aufzählung unserer Fuckups <span>→</span></a></li><li><a href="#fuckups">Link: Lessons learned <span>→</span></a></li><li><a href="#kontakt">Eigenen Fuckup melden <span>→</span></a></li></ul></div>
+<ul class="fl"><li><span class="off">Fuckupnight – Vorträge &amp; Austausch <span class="soon">In Vorbereitung · Q1 2027</span></span></li><li><span class="off">Aufzählung unserer Fuckups <span class="soon">In Vorbereitung · Q1 2027</span></span></li><li><span class="off">Lessons learned <span class="soon">In Vorbereitung · Q1 2027</span></span></li><li><a href="#kontakt">Eigenen Fuckup melden <span>→</span></a></li></ul></div>
 </div></section>
 
 <section class="panel" id="rebells"><div class="wrap center">
 <p class="kicker">Beispiele</p><h2>Die Rebells – verschiedene Rebells</h2>
-<p class="lead">Aus unterschiedlichen Branchen und Gewerken: Design, Marketing, Produktion, Merchandise, Vorrichtungen, Zerspanung, 3D-Druck – und Retail, Food, Liquor.</p>
-<div class="chips" style="justify-content:center"><span class="hot">Design</span><span class="hot">Marketing</span><span class="hot">Produktion</span><span>Merchandise</span><span>Vorrichtungen</span><span>Zerspanung</span><span>3D-Druck</span><span>Retail</span><span>Food</span><span>Liquor</span></div>
+<p class="lead">Aus unterschiedlichen Branchen und Gewerken: Design, Marketing, Produktion, Merchandise, Vorrichtungen, Zerspanung, 3D-Druck – und Retail.</p>
+<div class="chips" style="justify-content:center"><span class="hot">Design</span><span class="hot">Marketing</span><span class="hot">Produktion</span><span>Merchandise</span><span>Vorrichtungen</span><span>Zerspanung</span><span>3D-Druck</span><span>Retail</span></div>
 </div></section>
 
 <section id="partner"><div class="wrap center">
-<p class="kicker">Partner &amp; Förderungen</p><h2>Ein Netzwerk, das fördert</h2>
-<p class="lead">Wir sind ein neu gegründetes Netzwerk aus Unternehmen der Hardwareentwicklung und -produktion – mit starken Partnern und Förderzugängen (z.&nbsp;B. IHK, Fraunhofer-Netzwerk). Die Förderung mehrerer Startups ist möglich.</p>
-<div class="chips" style="justify-content:center"><span>IHK</span><span>Fraunhofer</span><span>Fuchs 2023</span><span>BERNBAU</span><span>WOJcon Consulting</span><span>TIMWOOD</span></div>
+<p class="kicker">Partner &amp; Netzwerk</p><h2>Ein Netzwerk, das fördert</h2>
+<p class="lead">Wir sind ein neu gegründetes Netzwerk aus Unternehmen der Hardwareentwicklung und -produktion. Die Förderung mehrerer Startups ist möglich. Unsere Partner in der Region:</p>
+<div class="prt">
+<div class="card"><h3>Digital Hub Bonn · LevelHub</h3><p>Startup-Hub in Bonn. Besonders eng verbunden sind wir mit dem LevelHub – dem Wachstumsprogramm, das Startups zwölf Monate lang auf dem Weg zum Scale-up begleitet.</p><p><a href="https://www.digitalhub.de/" target="_blank" rel="noopener"><b>digitalhub.de →</b></a></p></div>
+<div class="card"><h3>WFEG Rheinbach</h3><p>Die Wirtschaftsförderung der Stadt Rheinbach – Ansprechpartner für Unternehmen, Gründer und Investoren und Betreiber des Gründer- und Technologiezentrums (GTZ).</p><p><a href="https://www.wfeg-rheinbach.de/" target="_blank" rel="noopener"><b>wfeg-rheinbach.de →</b></a></p></div>
+</div>
 </div></section>
 
 <section class="band center" id="kontakt"><div class="wrap">
@@ -236,12 +274,14 @@ nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);
 
 <section id="datenschutz" class="legal"><div class="wrap">
 <h1>Datenschutzerklärung</h1>
-<p class="note">Hinweis: Struktur – der finale Text wird vor dem Livegang durch die rechtlich geprüfte Fassung ersetzt. Bei Nutzung von Google Fonts per Link bitte ergänzen oder die Schriften lokal einbinden.</p>
+<p class="note">Hinweis: Struktur – der finale Text wird vor dem Livegang durch die rechtlich geprüfte Fassung ersetzt.</p>
 <h2>1. Verantwortliche Stelle</h2><p>WOJcon Consulting, Wolbersacker 10, D-53359 Rheinbach, Telefon 0228 – 92669692, kontakt@wojcon.de.</p>
 <h2>2. Server-Log-Dateien</h2><p>Beim Besuch dieser Website werden durch den Hosting-Anbieter automatisch Informationen in Server-Log-Dateien gespeichert (Browserart, Betriebssystem, Referrer-URL, Uhrzeit). Diese Daten sind nicht bestimmten Personen zuordenbar.</p>
 <h2>3. Kontakt per E-Mail und Telefon</h2><p>Bei Kontaktaufnahme werden die angegebenen Daten ausschließlich zur Bearbeitung der Anfrage verarbeitet (Art. 6 Abs. 1 lit. b bzw. f DSGVO).</p>
-<h2>4. Externe Inhalte &amp; Verlinkungen</h2><p>Diese Seite verlinkt auf wojcon.de und timwood.de; für deren Inhalte gelten die jeweiligen Datenschutzbestimmungen.</p>
-<h2>5. Ihre Rechte</h2><p>Sie haben jederzeit das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung sowie ein Beschwerderecht bei der zuständigen Aufsichtsbehörde.</p>
+<h2>4. Kontaktformular</h2><p>Wenn Sie uns über das Kontaktformular schreiben, werden Ihre Angaben (Nachricht, Name, E-Mail-Adresse oder Telefonnummer) zur Bearbeitung der Anfrage verarbeitet (Art. 6 Abs. 1 lit. a und b DSGVO). Für den Versand nutzen wir den Dienst Web3Forms, der die Nachricht per E-Mail an uns weiterleitet. Die Daten werden gelöscht, sobald die Anfrage abschließend bearbeitet ist und keine Aufbewahrungspflichten bestehen.</p>
+<h2>5. Externe Inhalte &amp; Verlinkungen</h2><p>Diese Seite verlinkt auf externe Seiten (u.&nbsp;a. wojcon.de, timwood.de, digitalhub.de, wfeg-rheinbach.de sowie Seiten unserer Kunden); für deren Inhalte gelten die jeweiligen Datenschutzbestimmungen.</p>
+<h2>6. Schriftarten</h2><p>Die verwendeten Schriftarten (Heebo, Lato) sind lokal auf unserem Server eingebunden. Beim Seitenaufruf wird keine Verbindung zu Servern von Google oder anderen Drittanbietern hergestellt.</p>
+<h2>7. Ihre Rechte</h2><p>Sie haben jederzeit das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung sowie ein Beschwerderecht bei der zuständigen Aufsichtsbehörde.</p>
 </div></section>
 </main>
 <footer><div class="wrap">
@@ -255,6 +295,13 @@ nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);
 <script>
 (function(){var h=document.getElementById("h"),b=document.getElementById("b");
 document.getElementById("y").textContent=new Date().getFullYear();
+var f=document.getElementById("chat"),m=document.getElementById("chatmsg");
+f.addEventListener("submit",function(e){e.preventDefault();
+if(f.access_key.value.indexOf("HIER")>-1){m.textContent="Das Formular ist noch nicht aktiv – schreib uns bitte an productionrebels@wojcon.de.";return}
+m.textContent="Wird gesendet …";
+fetch(f.action,{method:"POST",headers:{"Accept":"application/json"},body:new FormData(f)}).then(function(r){return r.json()}).then(function(d){
+if(d.success){f.reset();m.textContent="Danke! Deine Nachricht ist angekommen – wir melden uns."}else{m.textContent="Das hat nicht geklappt. Bitte schreib uns an productionrebels@wojcon.de."}
+}).catch(function(){m.textContent="Das hat nicht geklappt. Bitte schreib uns an productionrebels@wojcon.de."})});
 var now=Date.now();document.querySelectorAll("#ev li[data-end]").forEach(function(li){if(new Date(li.getAttribute("data-end")).getTime()<now)li.remove();});
 b.addEventListener("click",function(){var o=h.classList.toggle("open");b.setAttribute("aria-expanded",o?"true":"false")});
 document.querySelectorAll("#nav a").forEach(function(a){a.addEventListener("click",function(){h.classList.remove("open")})});})();

@@ -23,3 +23,10 @@ Kontaktdaten (WOJcon): productionrebels@wojcon.de · 0228 – 92669692 · Wolber
 ## Update (Design v3)
 
 Design der Live-Seite (WordPress/Divi) übernommen: weißer Grund, Lila `#b94ce8` als Akzentfläche, Heebo (Überschriften) + Lato (Text), Karten mit Schatten, Pillen-Buttons, Original-Logo/Hero-Grafik/Icons in `assets/img/`. Inhalte und SEO-Dateien unverändert (WOJcon-Kontaktdaten). Schriften kommen per Google-Fonts-Link (Datenschutztext ergänzen oder lokal einbinden).
+
+## Update (Dez 2026)
+
+- Kunden: Coturn, The Oater, LymphDot, CUBE Systems; Partner: Digital Hub Bonn/LevelHub, WFEG Rheinbach
+- Kontaktformular im Chat-Stil über Web3Forms: in `index.html` den Wert `WEB3FORMS-KEY-HIER-EINTRAGEN` durch den eigenen Access Key ersetzen (kostenlos auf web3forms.com, Ziel: productionrebels@wojcon.de). Bis dahin zeigt das Formular einen Hinweis auf die E-Mail-Adresse.
+- Schriften lokal in `assets/fonts/` (Heebo 700, Lato 400/700/900, OFL-Lizenz), keine Google-Fonts-Verbindung mehr
+- Vorschaubild für Shares: `assets/og-image.png` (1200×630)
