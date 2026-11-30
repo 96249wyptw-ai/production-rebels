@@ -36,6 +36,7 @@
       "url": "https://production-rebels.com/",
       "email": "productionrebels@wojcon.de",
       "telephone": "+49-228-92669692",
+      "sameAs": ["https://www.linkedin.com/company/production-rebels"],
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Wolbersacker 10",
@@ -149,6 +150,8 @@ footer p{margin-top:6px}
 .dk img.onw,.onw{border-radius:10px}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .onw{background:#fff;padding:6px 10px}}
 :root[data-theme="dark"] .onw{background:#fff;padding:6px 10px}
+.bafa{text-align:center;margin:34px auto 0;max-width:760px;font-size:15px;color:var(--muted)}.bafa b{color:var(--ink)}.bafa a{font-weight:700}
+.li{display:inline-flex;align-items:center;gap:8px}
 /* Stufen */
 .stufen{padding:80px 0 70px}
 .st4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:44px;position:relative}
@@ -214,14 +217,14 @@ footer p{margin-top:6px}
 @media(max-width:960px){.nw{grid-template-columns:1fr}.chat{transform:none;max-width:none}.st4{grid-template-columns:repeat(2,1fr)}.st4::before{display:none}}
 @media(max-width:600px){.wall{grid-template-columns:1fr 1fr;gap:22px 14px}.pi{min-height:170px;font-size:18px;padding:22px 12px 32px}}
 @media(max-width:960px){.hero .grid,.split{grid-template-columns:1fr}.hero .art{order:-1}.c4,.c3,.c6{grid-template-columns:repeat(2,1fr)}footer .g{grid-template-columns:1fr 1fr}.burger{display:block}
-nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;padding:16px 24px}header.open nav{display:flex}.panel{margin:0 14px}}
+header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;padding:16px 24px}header.open nav{display:flex}.panel{margin:0 14px}}
 @media(max-width:600px){.c4,.c3,.c6,footer .g{grid-template-columns:1fr}section{padding:56px 0}.card{padding:22px}}
 </style>
 </head>
 <body>
 <header id="h"><div class="bar">
 <a class="logo" href="#start" aria-label="Production Rebels – Start"><img class="onw" src="assets/img/Logo-1.png" alt="Production Rebels"></a>
-<nav id="nav" aria-label="Hauptnavigation"><a href="#prozess">Prozess</a><a href="#netzwerk">Netzwerk</a><a href="#unterstuetzung">Unterstützung</a><a href="#news">News</a><a href="#fuckups">FuckUps</a><a href="#partner">Partner</a><a class="btn" href="#kontakt">Kontakt</a></nav>
+<nav id="nav" aria-label="Hauptnavigation"><a href="#stufen">Wo stehst du?</a><a href="#prozess">Prozess</a><a href="#netzwerk">Netzwerk</a><a href="#unterstuetzung">Unterstützung</a><a href="#news">News</a><a href="#fuckups">FuckUps</a><a href="#partner">Partner</a><a class="btn" href="#kontakt">Kontakt</a></nav>
 <button class="burger" id="b" aria-label="Menü öffnen" aria-expanded="false"><span></span><span></span><span></span></button>
 </div></header>
 <main>
@@ -230,7 +233,7 @@ nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);
 <p class="kicker">Vom Konzept zur Kommerzialisierung:</p>
 <h1>Starte in die Serienproduktion deiner Produktidee – mit unserem Know-how</h1>
 <p class="lead">Entdecke die Power der Serienproduktion und bring deine Innovationen auf den Markt. Gemeinsam sind wir ein starkes Netzwerk von Unternehmen, das sich auf die Förderung von Hardware-Startups spezialisiert hat.</p>
-<div class="btns"><a class="btn" href="#kontakt">Kontakt</a><a class="btn" href="#prozess">So funktioniert’s</a></div>
+<div class="btns"><a class="btn pur" href="#netzwerk" id="toChat">Schreib uns</a><a class="btn" href="#stufen">So funktioniert’s</a></div>
 <div class="tags"><span>Produktionskonzepte</span><span>Fehleranalyse</span><span>Troubleshooting</span><span>Support</span><span>Controlling</span><span>Materialwirtschaft</span><span>Marketing</span></div>
 </div>
 <div class="art"><img class="onw" src="assets/img/Unbenannt-1.png" alt="Illustration: Kopf, aus dem eine Blume mit Zahnrad, Glühbirne und Stern wächst"></div>
@@ -298,9 +301,11 @@ nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);
 <div class="card"><img class="ic" src="assets/img/ai_generator02_icon_11.png" alt=""><h3>Unser Ziel</h3><p>Gründerinnen und Gründern dabei helfen, ihre Hardware-Innovationen erfolgreich in den Markt zu bringen.</p></div>
 <div class="card"><img class="ic" src="assets/img/ai_generator07_icon_6.png" alt=""><h3>Kostenfreie Planung</h3><p>Fertigungslayout, Logistik, Lieferanten, Teambildung – überzeuge uns von deiner Idee, wir planen die erste Produktion mit dir.</p></div>
 <div class="card"><img class="ic" src="assets/img/ai_generator12_icon_1.png" alt=""><h3>Flexibilität</h3><p>Keine Bindung an uns, keine Abgabe von Unternehmensanteilen. Du bestimmst den Umfang der Zusammenarbeit.</p></div>
-<div class="card"><img class="ic" src="assets/img/ai_generator09_icon_4.png" alt=""><h3>Erstgespräch</h3><p>Stell deine Idee vor – telefonisch, per Video-Call oder persönlich. Gerne 20 Minuten an einem Mittwoch zwischen 10 und 12 Uhr.</p></div>
+<div class="card"><img class="ic" src="assets/img/ai_generator09_icon_4.png" alt=""><h3>Erstgespräch</h3><p>Stell deine Idee vor – telefonisch, per Video-Call oder persönlich. Gerne 20 Minuten – Termin nach Absprache.</p></div>
 <div class="card"><img class="ic" src="assets/img/ai_generator03_icon_10.png" alt=""><h3>Prozess-Know-how</h3><p>Erfahrung von <a href="https://www.wojcon.de/" target="_blank" rel="noopener">WOJcon Consulting</a>: Wertstrom, 5S, Fertigungslayout, Qualität. Lean-Wissen auf <a href="https://timwood.de/" target="_blank" rel="noopener">timwood.de</a>.</p></div>
-</div></div></section>
+</div>
+<p class="bafa"><b>Mehr als Netzwerk gefragt?</b> Individuelle Beratung ist über <a href="https://www.wojcon.de/" target="_blank" rel="noopener">WOJcon Consulting</a> möglich. WOJcon ist beim BAFA als Beratungsunternehmen gelistet.</p>
+</div></section>
 
 <section id="stimmen"><div class="wrap">
 <div class="center"><p class="kicker">Kunden</p><h2>Mit diesen Kunden arbeiten wir zusammen</h2></div>
@@ -374,17 +379,18 @@ nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);
 
 <section class="band y center" id="kontakt"><div class="wrap">
 <p class="kicker">Kontakt</p>
-<h2>Kontaktieren Sie uns noch heute:</h2>
-<p class="lead">Direkter Austausch, keine Aktenberge. Gerne reservieren Sie 20 Minuten an einem Mittwoch zwischen 10 und 12 Uhr, oder schlagen Sie einen anderen Termin vor.</p>
+<h2>Kontaktier uns noch heute</h2>
+<p class="lead">Direkter Austausch, keine Aktenberge. Reservier dir gerne 20 Minuten – Termin nach Absprache.</p>
 <p style="margin-top:20px"><a class="big" href="mailto:productionrebels@wojcon.de">E-Mail: productionrebels@wojcon.de</a><br><a class="big" href="tel:+4922892669692">Telefon: 0228 – 92669692</a></p>
 <p style="margin-top:10px">Wolbersacker 10 · 53359 Rheinbach · Lokales Büro: Bonn</p>
+<p style="margin-top:22px"><a class="btn li" href="https://www.linkedin.com/company/production-rebels" target="_blank" rel="noopener">Folge uns auf LinkedIn →</a></p>
 </div></section>
 
 <section id="impressum" class="legal"><div class="wrap">
 <h1>Impressum</h1>
 <p><strong>WOJcon Consulting</strong><br>Wolbersacker 10<br>D-53359 Rheinbach<br>Lokales Büro: Bonn</p>
 <p>Telefon: <a href="tel:+4922892669692">0228 – 92669692</a><br>E-Mail: <a href="mailto:kontakt@wojcon.de">kontakt@wojcon.de</a> (Rebels: <a href="mailto:productionrebels@wojcon.de">productionrebels@wojcon.de</a>)</p>
-<p>Vertretungsberechtigt: Jörg Wojtun (Geschäftsführer)<br>Umsatzsteuer-Identifikationsnummer gemäß § 27 a UStG: DE 206/5365/2215</p>
+<p>Vertretungsberechtigt: Jörg Wojtun (Geschäftsführer)<br>Umsatzsteuer-Identifikationsnummer gemäß § 27 a UStG: DE330651668</p>
 <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2><p>Jörg Wojtun, Anschrift wie oben.</p>
 </div></section>
 
@@ -394,19 +400,19 @@ nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);
 <h2>1. Verantwortliche Stelle</h2><p>WOJcon Consulting, Wolbersacker 10, D-53359 Rheinbach, Telefon 0228 – 92669692, kontakt@wojcon.de.</p>
 <h2>2. Server-Log-Dateien</h2><p>Beim Besuch dieser Website werden durch den Hosting-Anbieter automatisch Informationen in Server-Log-Dateien gespeichert (Browserart, Betriebssystem, Referrer-URL, Uhrzeit). Diese Daten sind nicht bestimmten Personen zuordenbar.</p>
 <h2>3. Kontakt per E-Mail und Telefon</h2><p>Bei Kontaktaufnahme werden die angegebenen Daten ausschließlich zur Bearbeitung der Anfrage verarbeitet (Art. 6 Abs. 1 lit. b bzw. f DSGVO).</p>
-<h2>4. Kontaktformular</h2><p>Wenn Sie uns über das Kontaktformular schreiben, werden Ihre Angaben (Nachricht, Name, E-Mail-Adresse oder Telefonnummer) zur Bearbeitung der Anfrage verarbeitet (Art. 6 Abs. 1 lit. a und b DSGVO). Für den Versand nutzen wir den Dienst Web3Forms, der die Nachricht per E-Mail an uns weiterleitet. Die Daten werden gelöscht, sobald die Anfrage abschließend bearbeitet ist und keine Aufbewahrungspflichten bestehen.</p><p>Über das Formular „Fuckup melden“ eingesendete Beiträge veröffentlichen wir nur mit Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), nach unserer Prüfung und ausschließlich mit Vornamen. Sie können die Einwilligung jederzeit per E-Mail an productionrebels@wojcon.de widerrufen; der Beitrag wird dann entfernt.</p>
-<h2>5. Externe Inhalte &amp; Verlinkungen</h2><p>Diese Seite verlinkt auf externe Seiten (u.&nbsp;a. wojcon.de, timwood.de, digitalhub.de, wfeg-rheinbach.de sowie Seiten unserer Kunden); für deren Inhalte gelten die jeweiligen Datenschutzbestimmungen.</p>
+<h2>4. Kontaktformular</h2><p>Wenn du uns über das Kontaktformular schreibst, werden deine Angaben (Nachricht, Name, E-Mail-Adresse oder Telefonnummer) zur Bearbeitung der Anfrage verarbeitet (Art. 6 Abs. 1 lit. a und b DSGVO). Für den Versand nutzen wir den Dienst Web3Forms, der die Nachricht per E-Mail an uns weiterleitet. Die Daten werden gelöscht, sobald die Anfrage abschließend bearbeitet ist und keine Aufbewahrungspflichten bestehen.</p><p>Über das Formular „Fuckup melden“ eingesendete Beiträge veröffentlichen wir nur mit deiner Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), nach unserer Prüfung und ausschließlich mit Vornamen. Du kannst die Einwilligung jederzeit per E-Mail an productionrebels@wojcon.de widerrufen; der Beitrag wird dann entfernt.</p>
+<h2>5. Externe Inhalte &amp; Verlinkungen</h2><p>Diese Seite verlinkt auf externe Seiten (u.&nbsp;a. wojcon.de, timwood.de, digitalhub.de, wfeg-rheinbach.de, linkedin.com sowie Seiten unserer Kunden); für deren Inhalte gelten die jeweiligen Datenschutzbestimmungen.</p>
 <h2>6. Schriftarten</h2><p>Die verwendeten Schriftarten (Heebo, Lato, Caveat) sind lokal auf unserem Server eingebunden. Beim Seitenaufruf wird keine Verbindung zu Servern von Google oder anderen Drittanbietern hergestellt.</p>
-<h2>7. Ihre Rechte</h2><p>Sie haben jederzeit das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung sowie ein Beschwerderecht bei der zuständigen Aufsichtsbehörde.</p>
+<h2>7. Deine Rechte</h2><p>Du hast jederzeit das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung sowie ein Beschwerderecht bei der zuständigen Aufsichtsbehörde.</p>
 </div></section>
 </main>
 <footer><div class="wrap">
 <div class="g">
-<div><h4>Production Rebels<br>Mach deine Startup-Idee zur Realität!</h4><p>Vom Prototyp zur Serie – Serienproduktion für Hardware-Startups.</p></div>
+<div><img src="assets/img/Logo-weiss.png" alt="Production Rebels" style="height:44px;width:auto;margin-bottom:16px"><h4>Mach deine Startup-Idee zur Realität!</h4><p>Vom Prototyp zur Serie – Serienproduktion für Hardware-Startups.</p></div>
 <div><h4>Production Rebels</h4><p><a href="#netzwerk">Über</a><br><a href="#unterstuetzung">Unterstützung</a><br><a href="#kontakt">Kontakt</a></p></div>
 <div><h4>WOJcon Netzwerk</h4><p><a href="https://www.wojcon.de/" target="_blank" rel="noopener">WOJcon Consulting</a><br><a href="https://timwood.de/" target="_blank" rel="noopener">TIMWOOD</a></p></div>
 </div>
-<div class="fb"><nav aria-label="Rechtliches"><a href="#impressum">Impressum</a><a href="#datenschutz">Datenschutz</a></nav><span>© <span id="y">2026</span> Production Rebels · by WOJcon</span></div>
+<div class="fb"><nav aria-label="Rechtliches"><a href="#impressum">Impressum</a><a href="#datenschutz">Datenschutz</a><a href="https://www.linkedin.com/company/production-rebels" target="_blank" rel="noopener">LinkedIn</a></nav><span>© <span id="y">2026</span> Production Rebels · by WOJcon</span></div>
 </div></footer>
 <script>
 (function(){var h=document.getElementById("h"),b=document.getElementById("b");
@@ -440,6 +446,7 @@ function phase(ph){document.querySelectorAll("#qr button").forEach(function(b){b
  ta.value="Ich stehe gerade bei: "+ph+" – ";f.classList.add("open")}
 document.querySelectorAll("#qr button").forEach(function(b){b.addEventListener("click",function(){phase(b.getAttribute("data-ph"));ta.focus();var v=ta.value;ta.setSelectionRange(v.length,v.length)})});
 document.querySelectorAll(".here").forEach(function(b){b.addEventListener("click",function(){phase(b.getAttribute("data-ph"));document.getElementById("netzwerk").scrollIntoView({behavior:"smooth"});setTimeout(function(){ta.focus({preventScroll:true})},600)})});
+document.getElementById("toChat").addEventListener("click",function(){setTimeout(function(){ta.focus({preventScroll:true})},600)});
 var st4=document.getElementById("st4");
 if("IntersectionObserver" in window){new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){st4.classList.add("on");o.disconnect()}})},{threshold:.35}).observe(st4)}else{st4.classList.add("on")}
 f.addEventListener("submit",function(e){e.preventDefault();if(!f.classList.contains("open")){f.classList.add("open");f.name.focus();return}
