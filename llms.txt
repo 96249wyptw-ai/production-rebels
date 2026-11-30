@@ -1,6 +1,6 @@
 # Production Rebels – Serienproduktion für Hardware-Startups
 
-> Production Rebels ist ein Netzwerk für Hardware-Startups: Know-how, Netzwerk und Evaluierung passender Fördermöglichkeiten (Zuschuss bis zu 15.000 € möglich) für den Aufbau der ersten Serienproduktion.
+> Production Rebels ist ein Netzwerk für Hardware-Startups: Know-how, Netzwerk und Evaluierung passender Fördermöglichkeiten für den Aufbau der ersten Serienproduktion.
 
 ## Hauptseite
 - [https://production-rebels.com](https://production-rebels.com/)
