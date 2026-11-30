@@ -18,3 +18,8 @@ Statische Webseite für **Production Rebels** – Neuaufbau als reine HTML-Seite
 Dunkles Neon-Design (Violett/Blau/Gold/Rot auf Near-Black), Arial. Der 8-Arm-Stern im Hero baut sich animiert auf (Idee → Prototyp → Vorserie → Serie). Sektionen: Hero mit Leistungs-Keywords, 6-Schritte-Prozess (Idee → Planen → Testen → Produzieren → Launchen → Vermarkten), Netzwerk + Stimmen, Vision/Was wir können (Förder-Check bis 15.000 €), Partner/Förderungen, News mit Schlagwörtern, FuckUps, Die Rebells, Kontakt, Impressum/Datenschutz.
 
 Kontaktdaten (WOJcon): productionrebels@wojcon.de · 0228 – 92669692 · Wolbersacker 10, 53359 Rheinbach (lokales Büro: Bonn).
+
+
+## Update (Design v3)
+
+Design der Live-Seite (WordPress/Divi) übernommen: weißer Grund, Lila `#b94ce8` als Akzentfläche, Heebo (Überschriften) + Lato (Text), Karten mit Schatten, Pillen-Buttons, Original-Logo/Hero-Grafik/Icons in `assets/img/`. Inhalte und SEO-Dateien unverändert (WOJcon-Kontaktdaten). Schriften kommen per Google-Fonts-Link (Datenschutztext ergänzen oder lokal einbinden).
