@@ -40,4 +40,4 @@ Design der Live-Seite (WordPress/Divi) übernommen: weißer Grund, Lila `#b94ce8
   - **Neue Fuckups nur nach Freigabe durch Jörg eintragen**: in `index.html` im Array `FUCKUPS` einen Eintrag ergänzen (`text`, `lehre`, `name`, `phase`)
 - Ablauf Schritt 4: Bubble „Wiederholbare Qualität“
 - Handschrift-Schrift Caveat lokal in `assets/fonts/` (OFL)
-- Beide Formulare nutzen denselben Web3Forms-Platzhalter `WEB3FORMS-KEY-HIER-EINTRAGEN` (2× in `index.html` ersetzen)
+- Beide Formulare nutzen denselben Web3Forms Access Key (Ziel: productionrebels@wojcon.de), eingetragen in `index.html`
