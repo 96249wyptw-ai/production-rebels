@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /fuckup.php
+Disallow: /data/
 
 # KI-Crawler ausdruecklich erlaubt (KI-Auffindbarkeit)
 User-agent: GPTBot
