@@ -33,6 +33,7 @@
       "@type": "Organization",
       "@id": "https://production-rebels.com/#org",
       "name": "Production Rebels",
+      "parentOrganization": { "@type": "Organization", "name": "WOJcon Consulting", "url": "https://www.wojcon.de/" },
       "url": "https://production-rebels.com/",
       "email": "productionrebels@wojcon.de",
       "telephone": "+49-228-92669692",
@@ -78,6 +79,7 @@ h2{font-size:clamp(24px,4vw,44px)}h3{font-size:22px;line-height:1.4}
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
 header .bar{max-width:var(--wrap);margin:0 auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
 .logo img{height:40px;width:auto}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}.logo .by{font-size:12px;font-weight:900;letter-spacing:.5px;color:var(--muted);border-left:1.5px solid var(--line);padding-left:12px;line-height:1.2;white-space:nowrap}
 nav{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
 nav a{text-decoration:none;font-weight:700;font-size:14px}nav a:hover{color:var(--purple)}
 nav a.btn{padding:9px 20px}nav a.btn:hover{color:var(--bg)}
@@ -136,7 +138,11 @@ nav a.btn{padding:9px 20px}nav a.btn:hover{color:var(--bg)}
 .ele{width:100%;max-width:380px;height:auto;margin:0 auto}
 .big{display:inline-block;text-decoration:none;font-family:Heebo,sans-serif;font-weight:700;font-size:clamp(18px,2.6vw,28px);margin:6px 0}
 .big:hover{text-decoration:underline}
-.legal{padding:50px 0;border-top:1px solid var(--line)}
+.legal{padding:34px 0;border-top:1px solid var(--line)}
+.lbtns{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.lbtn{font:inherit;font-weight:900;font-size:15px;border:2px solid var(--ink);background:transparent;color:var(--ink);border-radius:100px;padding:9px 22px;cursor:pointer;display:inline-flex;gap:10px;align-items:center}
+.lbtn span{font-size:18px;line-height:1;transition:transform .2s}.lbtn[aria-expanded="true"]{background:var(--ink);color:var(--bg)}.lbtn[aria-expanded="true"] span{transform:rotate(45deg)}
+.lpanel{margin-top:30px;scroll-margin-top:90px}
 .legal h1{font-size:28px;margin-bottom:14px}.legal h2{font-size:17px;margin:18px 0 4px}
 .legal p{color:var(--muted);font-size:14.5px;max-width:820px;margin:4px 0}
 .note{border:1.5px solid var(--purple);background:var(--soft);border-radius:8px;padding:8px 14px;font-size:13.5px;margin-bottom:14px;max-width:820px}
@@ -229,7 +235,7 @@ header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var
 </head>
 <body>
 <header id="h"><div class="bar">
-<a class="logo" href="#start" aria-label="Production Rebels – Start"><img class="onw" src="assets/img/Logo-1.png" alt="Production Rebels"></a>
+<a class="logo" href="#start" aria-label="Production Rebels – Start, ein Angebot von WOJcon Consulting"><img class="onw" src="assets/img/Logo-1.png" alt="Production Rebels"><span class="by">by WOJcon</span></a>
 <nav id="nav" aria-label="Hauptnavigation"><a href="#stufen">Wo stehst du?</a><a href="#prozess">Prozess</a><a href="#netzwerk">Netzwerk</a><a href="#unterstuetzung">Unterstützung</a><a href="#news">News</a><a href="#fuckups">FuckUps</a><a href="#partner">Partner</a><a class="btn" href="#kontakt">Kontakt</a></nav>
 <button class="burger" id="b" aria-label="Menü öffnen" aria-expanded="false"><span></span><span></span><span></span></button>
 </div></header>
@@ -392,16 +398,15 @@ header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var
 <p style="margin-top:22px"><a class="btn li" href="https://www.linkedin.com/company/production-rebels" target="_blank" rel="noopener">Folge uns auf LinkedIn →</a></p>
 </div></section>
 
-<section id="impressum" class="legal"><div class="wrap">
-<h1>Impressum</h1>
+<section id="rechtliches" class="legal"><div class="wrap">
+<div class="lbtns"><button type="button" class="lbtn" data-l="impressum" aria-expanded="false" aria-controls="impressum">Impressum <span>+</span></button><button type="button" class="lbtn" data-l="datenschutz" aria-expanded="false" aria-controls="datenschutz">Datenschutz <span>+</span></button></div>
+<div id="impressum" class="lpanel" hidden><h1>Impressum</h1>
 <p><strong>WOJcon Consulting</strong><br>Wolbersacker 10<br>D-53359 Rheinbach<br>Lokales Büro: Bonn</p>
 <p>Telefon: <a href="tel:+4922892669692">0228 – 92669692</a><br>E-Mail: <a href="mailto:kontakt@wojcon.de">kontakt@wojcon.de</a> (Rebels: <a href="mailto:productionrebels@wojcon.de">productionrebels@wojcon.de</a>)</p>
 <p>Vertretungsberechtigt: Jörg Wojtun (Geschäftsführer)<br>Umsatzsteuer-Identifikationsnummer gemäß § 27 a UStG: DE330651668</p>
 <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2><p>Jörg Wojtun, Anschrift wie oben.</p>
-</div></section>
-
-<section id="datenschutz" class="legal"><div class="wrap">
-<h1>Datenschutzerklärung</h1>
+</div>
+<div id="datenschutz" class="lpanel" hidden><h1>Datenschutzerklärung</h1>
 <p class="note">Hinweis: Struktur – der finale Text wird vor dem Livegang durch die rechtlich geprüfte Fassung ersetzt.</p>
 <h2>1. Verantwortliche Stelle</h2><p>WOJcon Consulting, Wolbersacker 10, D-53359 Rheinbach, Telefon 0228 – 92669692, kontakt@wojcon.de.</p>
 <h2>2. Server-Log-Dateien</h2><p>Beim Besuch dieser Website werden durch den Hosting-Anbieter automatisch Informationen in Server-Log-Dateien gespeichert (Browserart, Betriebssystem, Referrer-URL, Uhrzeit). Diese Daten sind nicht bestimmten Personen zuordenbar.</p>
@@ -410,11 +415,12 @@ header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var
 <h2>5. Externe Inhalte &amp; Verlinkungen</h2><p>Diese Seite verlinkt auf externe Seiten (u.&nbsp;a. wojcon.de, timwood.de, digitalhub.de, wfeg-rheinbach.de, linkedin.com sowie Seiten unserer Kunden); für deren Inhalte gelten die jeweiligen Datenschutzbestimmungen.</p>
 <h2>6. Schriftarten</h2><p>Die verwendeten Schriftarten (Heebo, Lato, Caveat) sind lokal auf unserem Server eingebunden. Beim Seitenaufruf wird keine Verbindung zu Servern von Google oder anderen Drittanbietern hergestellt.</p>
 <h2>7. Deine Rechte</h2><p>Du hast jederzeit das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung sowie ein Beschwerderecht bei der zuständigen Aufsichtsbehörde.</p>
+</div>
 </div></section>
 </main>
 <footer><div class="wrap">
 <div class="g">
-<div><img src="assets/img/Logo-weiss.png" alt="Production Rebels" style="height:44px;width:auto;margin-bottom:16px"><h4>Mach deine Startup-Idee zur Realität!</h4><p>Vom Prototyp zur Serie – Serienproduktion für Hardware-Startups.</p></div>
+<div><img src="assets/img/Logo-weiss.png" alt="Production Rebels" style="height:44px;width:auto;margin-bottom:16px"><h4>Mach deine Startup-Idee zur Realität!</h4><p>Vom Prototyp zur Serie – Serienproduktion für Hardware-Startups.</p><p style="margin-top:12px">Production Rebels ist ein Angebot von <a href="https://www.wojcon.de/" target="_blank" rel="noopener"><b>WOJcon Consulting</b></a>.</p></div>
 <div><h4>Production Rebels</h4><p><a href="#netzwerk">Über</a><br><a href="#unterstuetzung">Unterstützung</a><br><a href="#kontakt">Kontakt</a></p></div>
 <div><h4>WOJcon Netzwerk</h4><p><a href="https://www.wojcon.de/" target="_blank" rel="noopener">WOJcon Consulting</a><br><a href="https://timwood.de/" target="_blank" rel="noopener">TIMWOOD</a></p></div>
 </div>
@@ -423,6 +429,13 @@ header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var
 <script>
 (function(){var h=document.getElementById("h"),b=document.getElementById("b");
 document.getElementById("y").textContent=new Date().getFullYear();
+/* Impressum / Datenschutz aufklappen */
+function legal(id,force,jump){var p=document.getElementById(id),bt=document.querySelector('.lbtn[data-l="'+id+'"]');if(!p||!bt)return;
+ var open=force!==undefined?force:p.hidden;p.hidden=!open;bt.setAttribute("aria-expanded",open);bt.querySelector("span").textContent=open?"+":"+";
+ if(open&&jump)setTimeout(function(){p.scrollIntoView({behavior:"smooth",block:"start"})},30)}
+document.querySelectorAll(".lbtn").forEach(function(bt){bt.addEventListener("click",function(){legal(bt.getAttribute("data-l"),undefined,true)})});
+document.querySelectorAll('a[href="#impressum"],a[href="#datenschutz"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);legal(id,true,true);history.replaceState(null,"","#"+id)})});
+if(location.hash==="#impressum"||location.hash==="#datenschutz")legal(location.hash.slice(1),true,true);
 /* ===== FUCKUP-WAND =====
    Nur Einträge, die Jörg ausdrücklich freigegeben hat!
    phase: "idee" | "prototyp" | "vorserie" | "serie"  */
