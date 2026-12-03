@@ -411,7 +411,7 @@ header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var
 <h2>1. Verantwortliche Stelle</h2><p>WOJcon Consulting, Wolbersacker 10, D-53359 Rheinbach, Telefon 0228 – 92669692, kontakt@wojcon.de.</p>
 <h2>2. Server-Log-Dateien</h2><p>Beim Besuch dieser Website werden durch den Hosting-Anbieter automatisch Informationen in Server-Log-Dateien gespeichert (Browserart, Betriebssystem, Referrer-URL, Uhrzeit). Diese Daten sind nicht bestimmten Personen zuordenbar.</p>
 <h2>3. Kontakt per E-Mail und Telefon</h2><p>Bei Kontaktaufnahme werden die angegebenen Daten ausschließlich zur Bearbeitung der Anfrage verarbeitet (Art. 6 Abs. 1 lit. b bzw. f DSGVO).</p>
-<h2>4. Kontaktformular</h2><p>Wenn du uns über das Kontaktformular schreibst, werden deine Angaben (Nachricht, Name, E-Mail-Adresse oder Telefonnummer) zur Bearbeitung der Anfrage verarbeitet (Art. 6 Abs. 1 lit. a und b DSGVO). Für den Versand nutzen wir den Dienst Web3Forms, der die Nachricht per E-Mail an uns weiterleitet. Die Daten werden gelöscht, sobald die Anfrage abschließend bearbeitet ist und keine Aufbewahrungspflichten bestehen.</p><p>Über das Formular „Fuckup melden“ eingesendete Beiträge veröffentlichen wir nur mit deiner Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), nach unserer Prüfung und ausschließlich mit Vornamen. Du kannst die Einwilligung jederzeit per E-Mail an productionrebels@wojcon.de widerrufen; der Beitrag wird dann entfernt.</p>
+<h2>4. Kontaktformular</h2><p>Wenn du uns über das Kontaktformular schreibst, werden deine Angaben (Nachricht, Name, E-Mail-Adresse oder Telefonnummer) zur Bearbeitung der Anfrage verarbeitet (Art. 6 Abs. 1 lit. a und b DSGVO). Für den Versand nutzen wir den Dienst Web3Forms, der die Nachricht per E-Mail an uns weiterleitet. Die Daten werden gelöscht, sobald die Anfrage abschließend bearbeitet ist und keine Aufbewahrungspflichten bestehen.</p><p>Über das Formular „Fuckup melden“ eingesendete Beiträge veröffentlichen wir nur mit deiner Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), nach unserer Prüfung und ausschließlich mit Vornamen. Bis zur Prüfung werden die Angaben auf unserem Webserver (IONOS) gespeichert; abgelehnte Beiträge löschen wir sofort, ungeprüfte spätestens nach 60 Tagen. Zum Schutz vor Missbrauch wird aus deiner IP-Adresse ein verschlüsselter Prüfwert (Hash) gebildet und höchstens eine Stunde aufbewahrt. Du kannst die Einwilligung jederzeit per E-Mail an productionrebels@wojcon.de widerrufen; der Beitrag wird dann entfernt.</p>
 <h2>5. Externe Inhalte &amp; Verlinkungen</h2><p>Diese Seite verlinkt auf externe Seiten (u.&nbsp;a. wojcon.de, timwood.de, digitalhub.de, wfeg-rheinbach.de, linkedin.com sowie Seiten unserer Kunden); für deren Inhalte gelten die jeweiligen Datenschutzbestimmungen.</p>
 <h2>6. Schriftarten</h2><p>Die verwendeten Schriftarten (Heebo, Lato, Caveat) sind lokal auf unserem Server eingebunden. Beim Seitenaufruf wird keine Verbindung zu Servern von Google oder anderen Drittanbietern hergestellt.</p>
 <h2>7. Deine Rechte</h2><p>Du hast jederzeit das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung sowie ein Beschwerderecht bei der zuständigen Aufsichtsbehörde.</p>
@@ -447,6 +447,11 @@ FUCKUPS.forEach(function(x,i){var d=document.createElement("div");d.className="p
  d.innerHTML='<span class="t"></span>'+(x.lehre?'<span class="l"><b>Lehre:</b> <span class="lt"></span></span>':'')+'<span class="who"></span><img class="ph" alt="" src="assets/stufen/'+x.phase+'.png">';
  d.querySelector(".t").textContent=x.text;if(x.lehre)d.querySelector(".lt").textContent=x.lehre;d.querySelector(".who").textContent="– "+x.name;wall.appendChild(d)});
 var add=document.createElement("div");add.className="pi add";add.style.setProperty("--rot","1.5deg");add.setAttribute("role","button");add.tabIndex=0;add.innerHTML='+ Dein Fuckup?<small>Erzähl ihn uns</small>';wall.appendChild(add);
+function pin(x,i,before){var d=document.createElement("div");d.className="pi c"+(i%4);d.style.setProperty("--rot",rots[i%rots.length]+"deg");
+ var ph=["idee","prototyp","vorserie","serie"].indexOf(x.phase)>-1?x.phase:"prototyp";
+ d.innerHTML='<span class="t"></span>'+(x.lehre?'<span class="l"><b>Lehre:</b> <span class="lt"></span></span>':'')+'<span class="who"></span><img class="ph" alt="" src="assets/stufen/'+ph+'.png">';
+ d.querySelector(".t").textContent=x.text;if(x.lehre)d.querySelector(".lt").textContent=x.lehre;d.querySelector(".who").textContent="– "+x.name;wall.insertBefore(d,before)}
+fetch("fuckup.php?action=list",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){(d.items||[]).forEach(function(x,i){pin(x,FUCKUPS.length+i,add)})}).catch(function(){});
 var ff=document.getElementById("fuckup-melden");
 function openF(e){if(e)e.preventDefault();ff.classList.add("open");ff.scrollIntoView({behavior:"smooth",block:"start"});setTimeout(function(){ff.querySelector("textarea").focus({preventScroll:true})},500)}
 add.addEventListener("click",openF);add.addEventListener("keydown",function(e){if(e.key==="Enter")openF(e)});
@@ -459,7 +464,18 @@ function wire(form,msg,okText){form.addEventListener("submit",function(e){e.prev
  if(d.success){form.reset();form.classList.remove("open");msg.textContent=okText}else{msg.textContent="Das hat nicht geklappt. Bitte schreib uns an productionrebels@wojcon.de."}
  }).catch(function(){msg.textContent="Das hat nicht geklappt. Bitte schreib uns an productionrebels@wojcon.de."})})}
 var f=document.getElementById("chat"),m=document.getElementById("chatmsg"),ta=document.getElementById("chatmsgin");
-wire(document.getElementById("fchat"),document.getElementById("fmsg"),"Danke! Wir schauen kurz drüber und hängen deinen Fuckup dann an die Wand.");
+/* Fuckup melden: 1. auf eigenem Server als "wartet auf Freigabe" speichern, 2. Mail mit Freigabe-Link über Web3Forms */
+(function(){var form=document.getElementById("fchat"),msg=document.getElementById("fmsg");
+ function fail(){msg.textContent="Das hat nicht geklappt. Bitte schreib uns an productionrebels@wojcon.de."}
+ form.addEventListener("submit",function(e){e.preventDefault();msg.textContent="Wird gesendet …";
+  var fd=new FormData(form);fd.append("action","submit");
+  fetch("fuckup.php",{method:"POST",body:fd}).then(function(r){return r.json()}).then(function(d){
+   if(!d.success){msg.textContent=d.error||"Das hat nicht geklappt.";return}
+   if(!d.review_url){msg.textContent="Danke!";return}
+   var mail=new FormData(form);mail.append("Freigabe-Link (prüfen, Tippfehler korrigieren, freigeben)",d.review_url);
+   return fetch(form.action,{method:"POST",headers:{"Accept":"application/json"},body:mail}).then(function(r){return r.json()}).then(function(m){
+    if(m.success){form.reset();msg.textContent="Danke! Wir schauen kurz drüber und hängen deinen Fuckup dann an die Wand."}else{fail()}})
+  }).catch(fail)})})();
 ta.addEventListener("focus",function(){f.classList.add("open")});ta.addEventListener("input",function(){f.classList.add("open")});
 function phase(ph){document.querySelectorAll("#qr button").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-ph")===ph)});
  ta.value="Ich stehe gerade bei: "+ph+" – ";f.classList.add("open")}
