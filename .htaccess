@@ -1,0 +1,11 @@
+# Production Rebels – Weiterleitungen
+RewriteEngine On
+
+# www.production-rebels.com  ->  production-rebels.com
+RewriteCond %{HTTP_HOST} ^www\.production-rebels\.com$ [NC]
+RewriteRule ^ https://production-rebels.com%{REQUEST_URI} [L,R=301]
+
+# http  ->  https
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
