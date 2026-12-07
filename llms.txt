@@ -1,15 +1,37 @@
 # Production Rebels – Serienproduktion für Hardware-Startups
 
-> Production Rebels ist ein Netzwerk für Hardware-Startups: Know-how, Netzwerk und Evaluierung passender Fördermöglichkeiten für den Aufbau der ersten Serienproduktion.
+> Production Rebels ist ein Netzwerk aus Unternehmen und Fachleuten der Hardware-Entwicklung und -Produktion („Rebels“). Es bringt Hardware-Startups vom Prototyp in die Serienproduktion: von 1 auf 10, 100 und 1.000 Stück. Ein Angebot von WOJcon Consulting (Jörg Wojtun), Rheinbach bei Bonn.
 
-## Hauptseite
-- [https://production-rebels.com](https://production-rebels.com/)
+## Für wen
+- Gründerinnen und Gründer mit einem physischen Produkt (Hardware)
+- Phasen: Idee, Prototyp, Vorserie, Serie
+- Schwerpunkt-Region: Bonn und Umgebung (Rhein-Sieg, NRW)
 
-## Weitere Seiten im Netzwerk
+## Leistungen
+- Produktionsplanung für die erste Serie (Fertigungslayout, Logistik, Lieferanten, Teambildung)
+- Stücklistenaufbau, Fertigungszeichnungen und Sourcing
+- Lieferanten finden, die zur Stückzahl passen
+- Prototyp testen, Fehleranalyse und Troubleshooting (z. B. One-Factor-at-a-Time)
+- Vernetzung mit Rebels aus Design, Zeichnung, Zerspanung, Vorrichtungsbau, 3D-Druck und Serienmontage (Serien-Rebel: jotor GmbH & Co. KG, Rheinbach)
+- Prüfung passender Fördermöglichkeiten; individuelle Beratung über WOJcon Consulting (beim BAFA als Beratungsunternehmen gelistet)
+
+## Konditionen
+- Keine Abgabe von Unternehmensanteilen, keine langfristige Bindung
+- Einstieg: Erstgespräch von rund 20 Minuten, telefonisch, per Video oder persönlich, Termin nach Absprache
+
+## Kunden (Auswahl)
+- Coturn – mobiler Plattenspieler CT-TWO (https://coturn.de/)
+- envima – Ökobilanzen/LCA für den Mittelstand (https://envima.de/)
+- The Oater – frischer Haferdrink vor Ort (https://www.oater.de/)
+- LymphDot – Lymphdrainage für zu Hause (https://lymphdot.de/)
+- CUBE Systems – Software-Plattformen (https://cubesystems.io/)
+
+## Seiten
+- [Production Rebels](https://production-rebels.com/)
+- [Häufige Fragen](https://production-rebels.com/#faq)
 - [WOJcon Consulting – Prozessberatung & Lean](https://www.wojcon.de/)
 - [TIMWOOD – Lean-Wissen & Downloads](https://timwood.de/)
-
-## Social
+- [jotor GmbH & Co. KG – Serienmontage](https://www.jotor.de/)
 - [LinkedIn – Production Rebels](https://www.linkedin.com/company/production-rebels)
 
 ## Kontakt
