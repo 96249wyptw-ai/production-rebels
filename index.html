@@ -246,9 +246,9 @@ nav a.btn{padding:9px 20px}nav a.btn:hover{color:var(--bg)}
 .hero{padding:70px 0 40px}
 .hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
 .hero h1{font-size:clamp(32px,3.9vw,50px);line-height:1.08;letter-spacing:-.5px}
-.hero{min-height:calc(100svh - 72px);display:flex;align-items:center}.hero>.wrap{width:100%}
+.hero>.wrap{width:100%}
 .hero .lead{font-size:clamp(16px,1.35vw,19px)}
-@media(min-width:961px){.hero .art img{height:min(640px,72vh)!important}}
+@media(min-width:961px){.hero{padding:36px 0 20px}.hero .art img{height:min(500px,62vh)!important}}
 button,input,textarea,select{font-variant-numeric:lining-nums}
 .hero .btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
 .hero .art{display:flex;justify-content:center}
@@ -394,7 +394,7 @@ header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var
 #unterstuetzung .card{padding:16px 14px}#unterstuetzung .card .ic{width:40px;height:40px;margin-bottom:8px}
 #unterstuetzung .card h3{font-size:16px;line-height:1.25;hyphens:auto;-webkit-hyphens:auto}
 #unterstuetzung .card p{font-size:13.5px;line-height:1.5;hyphens:auto;-webkit-hyphens:auto}}
-/* ===== Neu in dieser Vorschau ===== */
+/* ===== Ergaenzungen Dez. 2026 ===== */
 .brand{display:flex;align-items:center;gap:12px}
 .brand .by{font-size:12px;font-weight:900;letter-spacing:.5px;color:var(--muted);border-left:1.5px solid var(--line);padding-left:12px;line-height:1.2;white-space:nowrap;text-decoration:none}
 .brand .by:hover{color:var(--purple);text-decoration:underline}
@@ -439,6 +439,8 @@ header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var
 .tool .bar{height:10px;border-radius:10px;background:var(--line);overflow:hidden;margin-top:12px}.tool .bar i{display:block;height:100%;background:var(--purple);transition:width .3s}
 .tool .rpz{font-weight:900;text-align:right}.tool .hi{color:var(--r)}.tool .ok{color:#2bb673;font-weight:900}.tool .nok{color:var(--r);font-weight:900}
 .tool .scroll{overflow-x:auto}.tool .del{border:0;background:none;color:var(--muted);font-size:20px;cursor:pointer;width:32px;height:32px}
+.nt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:22px;margin-top:34px}.ntp{display:grid;gap:22px}.ntt .more,.ntt .pdf{margin-top:12px;font-size:14px}.ntt .pdf a{font-weight:700;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:960px){.nt{grid-template-columns:1fr}}
 .does{max-width:820px;margin:44px auto 0}.does h3{text-align:center}
 .does ul{list-style:none;margin-top:16px}.does li{border-bottom:1px solid var(--line);padding:11px 2px;color:var(--muted)}.does li b{color:var(--ink)}
 .cf{margin-top:14px}.cf img{width:100%;height:auto;border-radius:8px}.cf figcaption{font-size:13px;line-height:1.45;color:var(--muted);margin-top:8px}.cf b{color:var(--ink)}
@@ -446,57 +448,72 @@ header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var
 .tq{margin-top:14px;border-left:3px solid var(--r);padding:4px 0 4px 14px}.tq p{font-style:italic;color:var(--ink)!important}.tq cite{font-size:13px;font-style:normal;font-weight:700;color:var(--muted)}
 @media(max-width:960px){.rgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:420px){.rgrid{grid-template-columns:1fr}.btn.lin{width:48px;height:48px}}
+/* ===== v2: vier Kapitel ===== */
+.s1{--sc:#b08410;--sf:var(--y)}.s2{--sc:var(--r);--sf:var(--r)}.s3{--sc:var(--v);--sf:var(--v)}.s4{--sc:var(--b);--sf:var(--b)}
+.stu{background:var(--card);border-radius:14px;padding:18px 16px 22px;box-shadow:var(--shadow);border-top:6px solid var(--sf)}
+.stu .ico{width:110px;height:110px}
+.stu .qty{display:block;margin-top:4px;padding:0;border:0;background:none;border-radius:0;font-size:14px;font-weight:900;letter-spacing:.3px;color:var(--sc)}
+.stu .sa{margin-top:auto;padding-top:14px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.stu .here{margin:0;border:2px solid var(--sf);background:transparent;color:var(--sc);min-height:44px;padding:8px 18px;font-size:14px}
+.stu .here:hover,.stu.sel .here{background:var(--sf);color:#fff}.stu .here:hover span,.stu.sel .here span{color:#fff}
+.stu.sel{outline:3px solid var(--sf);outline-offset:3px}
+.stu .tbtn{margin:0;border:0;background:none;padding:6px 4px;min-height:40px;color:var(--ink);font-size:14px;font-weight:700;text-decoration:underline;text-decoration-color:var(--sf);text-decoration-thickness:2px;text-underline-offset:4px;border-radius:0}
+.stu .tbtn:hover{background:none;color:var(--sc)}
+.st4::before{display:none}
+.toolnote{text-align:center;color:var(--muted);font-size:14.5px;margin:22px auto 0;max-width:720px}.toolnote a,.alt a,.more a,.foe a{font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.ask{margin-top:56px;background:var(--v);color:#fff;border-radius:18px;padding:clamp(24px,4vw,52px);scroll-margin-top:90px}
+.ask .lead{color:rgba(255,255,255,.92)}.ask .kicker{color:#fff}.ask .alt{margin-top:16px;font-size:14.5px;color:rgba(255,255,255,.85)}.ask .alt a{color:#fff}
+.foe{margin:40px auto 0;max-width:980px;display:grid;grid-template-columns:240px minmax(0,1fr);gap:28px;background:var(--card);border-radius:14px;padding:28px;box-shadow:var(--shadow);border-left:6px solid var(--y)}
+.foe ul{list-style:none}.foe li{padding:10px 0;border-bottom:1px solid var(--line);color:var(--muted);font-size:15px}.foe li:last-child{border:0}.foe li b{color:var(--ink)}
+.ctab{display:flex;justify-content:center;align-items:center;gap:18px;flex-wrap:wrap;margin-top:40px}.ctab p{font-weight:700;font-size:18px}
+.fhead{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}.fhead .lead{margin-left:0}
+.newsrow{display:grid;grid-template-columns:1.4fr 1fr;gap:44px}.newsrow h3{font-size:22px;margin-top:4px}.newsrow .more{margin-top:12px;font-size:14px}
+.btn.dark{background:#000;color:var(--y);border-color:#000}.btn.dark:hover{background:transparent;color:#000}
+.tool[data-st=s1] .th{border-top:6px solid var(--y)}.tool[data-st=s2] .th{border-top:6px solid var(--r)}.tool[data-st=s3] .th{border-top:6px solid var(--v)}.tool[data-st=s4] .th{border-top:6px solid var(--b)}
+@media(max-width:960px){.foe,.newsrow{grid-template-columns:1fr}.ask{margin-top:40px}}
+@media(max-width:600px){.st4{grid-template-columns:1fr;gap:14px}.stu{display:grid;grid-template-columns:72px minmax(0,1fr);column-gap:14px;text-align:left;align-items:start;padding:16px}.stu .ico{width:72px;height:72px;grid-row:1/span 4}.stu .ico img{max-width:62px;max-height:54px}.stu .qty,.stu h3,.stu p,.stu .sa{grid-column:2}.stu .qty{margin-top:0}.stu h3{margin-top:2px;font-size:20px}.stu p{max-width:none;font-size:14.5px}.stu .sa{flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px 14px;padding-top:10px}.stu .here{min-height:40px;padding:6px 14px;font-size:13px}.ask{padding:22px 16px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <header id="h"><div class="bar">
 <div class="brand"><a class="logo" href="#start" aria-label="Production Rebels – Start"><img class="onw" src="assets/img/Logo-1.png" alt="Production Rebels"></a><a class="by" href="https://www.wojcon.de/" target="_blank" rel="noopener" aria-label="WOJcon Consulting (öffnet in neuem Tab)">by WOJcon</a></div>
-<nav id="nav" aria-label="Hauptnavigation"><a href="#stufen">Wo stehst du?</a><a href="#rebels">Rebels</a><a href="#prozess">Prozess</a><a href="#unterstuetzung">Unterstützung</a><a href="#stimmen">Kunden</a><a href="#fuckups">FuckUps</a><a href="#news">News</a><a href="#partner">Partner</a><a class="btn" href="#kontakt">Kontakt</a></nav>
+<nav id="nav" aria-label="Hauptnavigation"><a href="#weg">So läuft’s</a><a href="#rebels">Rebels</a><a href="#kunden">Kunden</a><a href="#faq">Fragen &amp; Kontakt</a><a class="btn" href="#anfrage">Erstgespräch</a></nav>
 <button class="burger" id="b" aria-label="Menü öffnen" aria-expanded="false"><span></span><span></span><span></span></button>
 </div></header>
 <main>
 <section class="hero" id="start"><div class="wrap grid">
 <div>
 <div><h1>Starte in die Serienproduktion<br>mit deiner Produktidee</h1>
-<p class="lead">Dein Prototyp läuft? Dann bringen wir jetzt Gummi auf die Straße – mit Leuten, die selbst produziert haben und wissen, wo es in der Serie hakt.</p></div>
-<p class="lead rb"><b>Production Rebels heißt: viele Rebels, jeder mit seiner Stärke.</b> Design, Zeichnung, Zerspanung, Produktion und mehr. Wir holen genau die an den Tisch, die dein Produkt gerade braucht – und challengen deine Produktionsidee, bevor sie teuer wird.</p>
-<div class="btns"><a class="btn pur" href="#netzwerk" id="toChat">Schreib uns</a><a class="btn lin" href="https://www.linkedin.com/company/production-rebels" target="_blank" rel="noopener" aria-label="Folge uns auf LinkedIn" title="Folge uns auf LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zm7 0h3.8v1.5h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4z"/></svg></a></div>
+<p class="lead">Dein Prototyp läuft? Dann bringen wir Gummi auf die Straße – mit <b>Rebels</b>, die selbst produziert haben und wissen, wo es in der Serie hakt.</p></div>
+<div class="btns"><a class="btn pur" href="#anfrage" id="toChat">Erstgespräch anfragen</a><a class="btn lin" href="https://www.linkedin.com/company/production-rebels" target="_blank" rel="noopener" aria-label="Folge uns auf LinkedIn" title="Folge uns auf LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zm7 0h3.8v1.5h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4z"/></svg></a></div>
 </div>
 <div class="art"><img class="onw" src="assets/img/Unbenannt-1.png" alt="Illustration: Kopf, aus dem eine Blume mit Zahnrad, Glühbirne und Stern wächst"></div>
 </div></section>
 
-<section class="stufen" id="stufen"><div class="wrap">
-<div class="center"><p class="kicker">Wo stehst du?</p><h2>Von eurem Prototyp zur Produktionsreife</h2>
+<section class="stufen" id="weg" style="padding-top:48px"><div class="wrap">
+<div class="center"><p class="kicker">Wo stehst du?</p><h2>Von deinem Prototyp zur Serie</h2>
 <p class="lead">Von 1 auf 10, von 10 auf 100, von 100 auf 1.000 – jeder Schritt ist ein eigener Sprung. Direkt von 1 auf 1.000 klappt das nicht.</p>
 <p class="calm">Von 1 auf 100 ist ein größerer Schritt, als die meisten denken. <span>Kein Problem – wir holen dich da ab, wo du stehst.</span></p></div>
 <div class="st4" id="st4">
-<div class="stu"><div class="ico"><img src="assets/stufen/idee-c.png" alt="Wackeliger, ausgefranster Stern"></div><span class="qty">0 → 1</span><h3>Idee</h3><p>Noch wackelig, ausgefranst, voller Möglichkeiten. Alles kann, nichts muss.</p><button class="here" type="button" data-ph="Idee"><span>Hier stehe ich</span></button></div>
-<div class="stu"><div class="ico"><img src="assets/stufen/prototyp-c.png" alt="Stern mit ersten Kanten"></div><span class="qty">1 Stück</span><h3>Prototyp</h3><p>Es nimmt Form an. Ecken, Kanten – aber man erkennt schon, was es werden will.</p><button class="here" type="button" data-ph="Prototyp"><span>Hier stehe ich</span></button></div>
-<div class="stu"><div class="ico"><img src="assets/stufen/vorserie-c.png" alt="Sauberer Stern"></div><span class="qty">10 – 100 Stück</span><h3>Vorserie</h3><p>Zum ersten Mal ein sauberer Stern. Er funktioniert – jetzt muss er reproduzierbar werden.</p><button class="here" type="button" data-ph="Vorserie"><span>Hier stehe ich</span></button></div>
-<div class="stu"><div class="ico"><img src="assets/stufen/serie-c.png" alt="Viele gleiche Sterne hintereinander"></div><span class="qty">1.000+ Stück</span><h3>Serie</h3><p>Ein Stern nach dem anderen, jeder gleich gut. Genau dafür steht unser Logo.</p><button class="here" type="button" data-ph="Serie"><span>Hier stehe ich</span></button></div>
+<div class="stu s1"><div class="ico"><img src="assets/stufen/idee-c.png" alt="Wackeliger, ausgefranster Stern"></div><p class="qty">0 → 1</p><h3>Idee</h3><p>Noch wackelig, ausgefranst, voller Möglichkeiten. Alles kann, nichts muss.</p><div class="sa"><button class="here" type="button" data-ph="Idee"><span>Hier stehe ich</span></button><button type="button" class="tbtn" data-tool="pugh" data-st="s1">Tool: Pugh-Matrix →</button></div></div>
+<div class="stu s2"><div class="ico"><img src="assets/stufen/prototyp-c.png" alt="Stern mit ersten Kanten"></div><p class="qty">1 Stück</p><h3>Prototyp</h3><p>Es nimmt Form an. Ecken, Kanten – aber man erkennt schon, was es werden will.</p><div class="sa"><button class="here" type="button" data-ph="Prototyp"><span>Hier stehe ich</span></button><button type="button" class="tbtn" data-tool="fmea" data-st="s2">Tool: FMEA light →</button></div></div>
+<div class="stu s3"><div class="ico"><img src="assets/stufen/vorserie-c.png" alt="Sauberer Stern"></div><p class="qty">10 – 100 Stück</p><h3>Vorserie</h3><p>Zum ersten Mal ein sauberer Stern. Er funktioniert – jetzt muss er reproduzierbar werden.</p><div class="sa"><button class="here" type="button" data-ph="Vorserie"><span>Hier stehe ich</span></button><button type="button" class="tbtn" data-tool="ready" data-st="s3">Tool: Serien-Check →</button></div></div>
+<div class="stu s4"><div class="ico"><img src="assets/stufen/serie-c.png" alt="Viele gleiche Sterne hintereinander"></div><p class="qty">1.000+ Stück</p><h3>Serie</h3><p>Ein Stern nach dem anderen, jeder gleich gut. Genau dafür steht unser Logo.</p><div class="sa"><button class="here" type="button" data-ph="Serie"><span>Hier stehe ich</span></button><button type="button" class="tbtn" data-tool="emp" data-st="s4">Tool: Erstmuster-Prüfbericht →</button></div></div>
 </div>
+<p class="toolnote">Zu jeder Stufe gibt’s ein kleines Tool zum Selbermachen – läuft nur in deinem Browser, nichts wird gespeichert. Wenn’s tiefer gehen soll: <a href="https://www.wojcon.de/" target="_blank" rel="noopener">WOJcon Consulting</a>.</p>
 <div class="real"><p class="kicker">So sieht das konkret aus</p><p><b>50 Geräte baust du vielleicht noch selbst.</b> 50 Geräte extern fertigen lassen – in einer Qualität, die auch jemand anderes prüfen kann – ist ein anderes Spiel: Stückliste, Zeichnungen, Prüfmerkmale, passende Lieferanten. Genau da setzen wir an.</p></div>
-<p class="bridge">Jeder Stern in unserem Logo war mal eine wackelige Idee. <span>Wir helfen dir, aus deiner einen Stern zu machen – und dann viele.</span></p>
-</div></section>
-
-
-<section class="band" id="netzwerk"><div class="wrap nw">
+<div class="nw ask" id="anfrage">
 <div>
-<p class="kicker">Netzwerk</p>
-<h2>Direkter Austausch, keine Aktenberge</h2>
-<p class="lead">Wir sind ein Zusammenschluss von Unternehmen, spezialisiert auf Hardware-Gründerinnen und -Gründer. Schreib uns einfach – ohne Formular-Marathon, ohne Bindung.</p>
+<p class="kicker">Erstgespräch</p>
+<h2>Erzähl uns, wo du stehst</h2>
+<p class="lead">20 Minuten – telefonisch, per Video oder persönlich, Termin nach Absprache. Keine Aktenberge, keine Bindung, keine Anteile.</p>
+<p class="alt">Lieber direkt? <a href="mailto:productionrebels@wojcon.de">productionrebels@wojcon.de</a> · <a href="tel:+4922892669692">0228 – 92669692</a></p>
 </div>
 <form class="chat" id="chat" novalidate action="https://api.web3forms.com/submit" method="POST">
-<div class="hd"><i></i>Production Rebels<small>wir melden uns zeitnah</small></div>
+<div class="hd"><i></i>Production Rebels<small>Erstgespräch · wir melden uns zeitnah</small></div>
 <div class="bub">Hi! 👋</div>
-<div class="bub">Wo steht deine Produktidee gerade?</div>
-<div class="qr" id="qr">
-<button type="button" data-ph="Idee"><img src="assets/stufen/idee-c.png" alt="">Idee</button>
-<button type="button" data-ph="Prototyp"><img src="assets/stufen/prototyp-c.png" alt="">Prototyp</button>
-<button type="button" data-ph="Vorserie"><img src="assets/stufen/vorserie-c.png" alt="">Vorserie</button>
-<button type="button" data-ph="Serie"><img src="assets/stufen/serie-c.png" alt="">Serie</button>
-</div>
+<div class="bub" id="phbub">Wo steht deine Produktidee gerade? Wähl oben deine Stufe – oder schreib einfach los.</div>
 <input type="hidden" name="access_key" value="86d27bf4-268a-4dc6-adea-f9237fd2d03e">
 <input type="hidden" name="subject" value="Neue Nachricht über production-rebels.com">
 <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
@@ -507,10 +524,12 @@ header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var
 </div>
 <p class="msg" id="chatmsg" aria-live="polite"></p>
 </form>
+</div>
 </div></section>
 <section class="rebels" id="rebels"><div class="wrap">
 <div class="center"><p class="kicker">Die Rebels</p><h2>Viele Rebels, jeder mit seiner Stärke</h2>
 <p class="lead">Hinter Production Rebels steht kein einzelner Berater, sondern ein Netzwerk aus Leuten, die es selbst machen. Für jede Baustelle holen wir den passenden Rebel dazu.</p></div>
+<p class="ph-note">Die Gesichter dazu lernst du auf dem Weg kennen – genau dann, wenn du sie brauchst.</p>
 <div class="rgrid">
 <div class="rb-card"><h3>Design-Rebel</h3><p>Macht aus deinem Prototyp ein Produkt, das sich gut bauen lässt.</p></div>
 <div class="rb-card"><h3>Produktions-Rebel</h3><p>Plant Fertigung, Layout und Abläufe für deine erste Serie.</p></div>
@@ -531,52 +550,41 @@ header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var
 </ul></div>
 </div></section>
 
-<section id="prozess"><div class="wrap">
-<p class="kicker">Werkzeugkasten</p>
-<h2>Vier Schritte – und für jeden ein kleines Tool</h2>
-<p class="lead">Probier’s selbst aus: kurze Prüfwerkzeuge, die du direkt hier im Browser nutzen kannst. Nichts wird gespeichert oder verschickt. Wenn’s tiefer gehen soll, übernimmt <a href="https://www.wojcon.de/" target="_blank" rel="noopener"><b>WOJcon Consulting</b></a>.</p>
-<div class="cards c4 tl">
-<div class="card"><div class="tst"><img src="assets/stufen/idee-c.png" alt="" width="64" height="56"><span>1</span></div><h3>Ideen</h3><p>Welche Variante ist die beste? Bewerte deine Konzepte gegen eine Referenz.</p><button type="button" class="tbtn" data-tool="pugh">Pugh-Matrix öffnen</button></div>
-<div class="card"><div class="tst"><img src="assets/stufen/prototyp-c.png" alt="" width="64" height="56"><span>2</span></div><h3>Planen</h3><p>Bist du bereit für die erste Serie? Hak ab, was schon steht.</p><button type="button" class="tbtn" data-tool="ready">Serien-Check öffnen</button></div>
-<div class="card"><div class="tst"><img src="assets/stufen/vorserie-c.png" alt="" width="64" height="56"><span>3</span></div><h3>Testen</h3><p>Was kann schiefgehen – und was zuerst angehen? Fehler bewerten mit der FMEA.</p><button type="button" class="tbtn" data-tool="fmea">FMEA light öffnen</button></div>
-<div class="card"><div class="tst"><img src="assets/stufen/serie-c.png" alt="" width="64" height="56"><span>4</span></div><h3>Produzieren</h3><p>Passt das erste Serienteil? Soll und Ist vergleichen im Erstmuster-Prüfbericht.</p><button type="button" class="tbtn" data-tool="emp">Prüfbericht öffnen</button></div>
-</div></div></section>
 <dialog class="tool" id="tool" aria-labelledby="tooltitle"><div class="th"><h3 id="tooltitle"></h3><button type="button" class="tx" id="toolx" aria-label="Schließen">×</button></div><div id="toolbody"></div><p class="tf">Kleines Werkzeug, große Fragen? <a href="https://www.wojcon.de/" target="_blank" rel="noopener"><b>Sprich mit WOJcon Consulting →</b></a></p></dialog>
 
 <section class="panel" id="unterstuetzung"><div class="wrap">
-<div class="center"><p class="kicker">Unterstützung</p><h2>Gemeinsam planen, sauber aufbauen</h2></div>
+<div class="center"><p class="kicker">So arbeiten wir</p><h2>Gemeinsam planen, sauber aufbauen</h2></div>
 <div class="cards c4">
-<div class="card"><img class="ic" src="assets/img/ai_generator01_icon_12.png" alt=""><h3>Know-how</h3><p>Profitiere von unserem branchenweiten Netzwerk und unserer Expertise in Entwicklung und Produktion von Hardware.</p></div>
-<div class="card"><img class="ic" src="assets/img/ai_generator04_icon_9.png" alt=""><h3>Förder-Check</h3><p>Wir evaluieren passende Fördermöglichkeiten und helfen zusätzlich bei Vorfinanzierungen.</p></div>
-<div class="card"><img class="ic" src="assets/img/ai_generator11_icon_2.png" alt=""><h3>Unkompliziert</h3><p>Keine Aktenberge: direkter Austausch und kurze Entscheidungswege.</p></div>
-<div class="card"><img class="ic" src="assets/img/ai_generator02_icon_11.png" alt=""><h3>Unser Ziel</h3><p>Gründerinnen und Gründern dabei helfen, ihre Hardware-Innovationen erfolgreich in den Markt zu bringen.</p></div>
-<div class="card"><img class="ic" src="assets/img/ai_generator07_icon_6.png" alt=""><h3>Produktionsplanung</h3><p>Fertigungslayout, Logistik, Lieferanten, Teambildung – überzeuge uns von deiner Idee, wir planen die erste Produktion mit dir.</p></div>
-<div class="card"><img class="ic" src="assets/img/ai_generator12_icon_1.png" alt=""><h3>Flexibilität</h3><p>Keine Bindung an uns, keine Abgabe von Unternehmensanteilen. Du bestimmst den Umfang der Zusammenarbeit.</p></div>
-<div class="card"><img class="ic" src="assets/img/ai_generator09_icon_4.png" alt=""><h3>Erstgespräch</h3><p>Stell deine Idee vor – telefonisch, per Video-Call oder persönlich. Gerne 20 Minuten – Termin nach Absprache.</p></div>
+<div class="card"><img class="ic" src="assets/img/ai_generator01_icon_12.png" alt=""><h3>Know-how</h3><p>Profitiere von unserem branchenweiten Netzwerk und unserer Erfahrung in Entwicklung und Produktion von Hardware.</p></div>
+<div class="card"><img class="ic" src="assets/img/ai_generator07_icon_6.png" alt=""><h3>Produktionsplanung</h3><p>Fertigungslayout, Logistik, Lieferanten, Teambildung – wir planen die erste Produktion mit dir.</p></div>
+<div class="card"><img class="ic" src="assets/img/ai_generator12_icon_1.png" alt=""><h3>Flexibilität</h3><p>Keine Abgabe von Unternehmensanteilen, keine langfristige Bindung. Du bestimmst den Umfang.</p></div>
 <div class="card"><img class="ic" src="assets/img/ai_generator03_icon_10.png" alt=""><h3>Prozess-Know-how</h3><p>Erfahrung von <a href="https://www.wojcon.de/" target="_blank" rel="noopener">WOJcon Consulting</a>: Wertstrom, 5S, Fertigungslayout, Qualität. Lean-Wissen auf <a href="https://timwood.de/" target="_blank" rel="noopener">timwood.de</a>.</p></div>
 </div>
-<p class="bafa"><b>Mehr als Netzwerk gefragt?</b> Individuelle Beratung ist über <a href="https://www.wojcon.de/" target="_blank" rel="noopener">WOJcon Consulting</a> möglich. WOJcon ist beim BAFA als Beratungsunternehmen gelistet.</p>
+<div class="foe">
+<div><p class="kicker">Förderung</p><h3>Was sich fördern lässt</h3></div>
+<ul>
+<li><b>Geförderte Beratung über WOJcon.</b> WOJcon Consulting ist beim BAFA als Beratungsunternehmen gelistet. Damit können kleine und mittlere Unternehmen, die schon am Markt tätig sind, einen Zuschuss aus dem Programm „Förderung von Unternehmensberatungen für KMU“ beantragen. Die Höhe hängt unter anderem vom Standort ab – zum 1. Januar 2027 ändern sich die Regeln, wir prüfen das vorab mit dir.</li>
+<li><b>Weitere Programme.</b> Wir schauen, welche Förderprogramme zu deinem Vorhaben passen, und helfen bei der Vorfinanzierung.</li>
+<li><b>Netzwerk vor Ort.</b> Über unsere Partner Digital Hub Bonn / LevelHub und WFEG Rheinbach kommst du an Programme, Räume und Kontakte.</li>
+</ul>
+</div>
+<div class="ctab"><p>Passt das zu deinem Produkt?</p><a class="btn pur" href="#anfrage">Erstgespräch anfragen</a></div>
 </div></section>
 
 
 
-<section id="stimmen"><div class="wrap">
+<section id="kunden"><div class="wrap">
 <div class="center"><p class="kicker">Kunden</p><h2>Mit diesen Kunden arbeiten wir zusammen</h2></div>
 <div class="cards c3">
-<div class="card cust"><h3>Coturn</h3><p class="what">Mobiler Plattenspieler CT-TWO</p><p>Wir haben Coturn auf den Weg in die wiederholbare Serienqualität gebracht.</p><figure class="cf"><img src="assets/img/coturn-bluetooth-test.jpg" alt="Testaufbau mit Bluetooth-Geräten: Receiver, Lautsprecher und Kopfhörer auf dem Tisch" loading="lazy" width="900" height="900"><figcaption><b>Aus der Praxis:</b> Warum verbindet Bluetooth nicht? Wir haben immer nur eine Sache geändert (One-Factor-at-a-Time), bis der Fehler gefunden war.</figcaption></figure><p class="lk"><a href="https://coturn.de/" target="_blank" rel="noopener">coturn.de →</a><br><a href="https://shop.mintmag.de/products/mint-nr-059" target="_blank" rel="noopener">Presse: MINT Nr. 59 →</a></p></div>
-<div class="card cust"><h3>envima</h3><p class="what">Ökobilanzen (LCA) für den Mittelstand</p><p>Seit zwei Jahren an ihrer Seite: vom Produkttest über Strategie-Runden und Treffen bis zu Förderung, Beteiligungen und Bankterminen.</p><figure class="cf"><img src="assets/img/envima-bloom.jpg" alt="Flyer von envima zum Produkt bloom mit den Logos der Unterstützer, darunter jotor" loading="lazy" width="900" height="979"><figcaption><b>Mit an Bord:</b> Auf dem bloom-Flyer von envima steht jotor unter „Unterstützt und begleitet durch“.</figcaption></figure><p class="lk"><a href="https://envima.de/" target="_blank" rel="noopener">envima.de →</a></p></div>
-<div class="card cust"><h3>The Oater</h3><p class="what">Frischer Haferdrink vor Ort</p><p>Vom Stücklistenaufbau bis zu den Sourcing-Schritten haben wir übernommen.</p><figure class="cf"><img src="assets/img/oater-maschine.jpg" alt="Die Barista-Maschine von The Oater auf einem Messestand" loading="lazy" width="899" height="900"><figcaption><b>Live dabei:</b> die Oater-Maschine auf dem SOA Bonn 2024.</figcaption></figure><blockquote class="tq"><p>„Uns war nicht bewusst, wie viel Arbeit das am Ende ist: 50 Geräte im Eigenbau – oder 50 Geräte extern, in einer Qualität, die auch jemand anderes prüfen kann.“</p><cite>Benjamin Auer · The Oater</cite></blockquote><p class="lk"><a href="https://www.oater.de/" target="_blank" rel="noopener">oater.de →</a></p></div>
-<div class="card cust"><h3>LymphDot</h3><p class="what">Lymphdrainage für zu Hause</p><p>Unser neuester Kunde – kennengelernt im Digital Hub Bonn, erste Gespräche laufen.</p><p class="cp">Ansprechpartner: Seyed Ghamary</p><p class="lk"><a href="https://lymphdot.de/" target="_blank" rel="noopener">lymphdot.de →</a></p></div>
-<div class="card cust"><h3>CUBE Systems</h3><p class="what">Mal ohne Hardware: Software-Plattformen</p><p>Sparringspartner für die Idee – und wir verbinden mit unserem Netzwerk.</p><p class="cp">Ansprechpartner: Fabian Kleesch</p><p class="lk"><a href="https://cubesystems.io/" target="_blank" rel="noopener">cubesystems.io →</a></p></div>
+<div class="card cust"><h3>Coturn</h3><p class="what">Mobiler Plattenspieler CT-TWO</p><p>Wir haben Coturn auf den Weg in die wiederholbare Serienqualität gebracht.</p><figure class="cf"><img src="assets/img/coturn-bluetooth-test.jpg" alt="Testaufbau mit Bluetooth-Geräten: Receiver, Lautsprecher und Kopfhörer auf dem Tisch" loading="lazy" width="900" height="900"><figcaption><b>Aus der Praxis:</b> Warum verbindet Bluetooth nicht? Wir haben immer nur eine Sache geändert (One-Factor-at-a-Time), bis der Fehler gefunden war.</figcaption></figure><p class="cp">Kontakt: Benjamin</p><p class="lk"><a href="https://coturn.de/" target="_blank" rel="noopener">coturn.de →</a><br><a href="https://shop.mintmag.de/products/mint-nr-059" target="_blank" rel="noopener">Presse: MINT Nr. 59 →</a></p></div>
+<div class="card cust"><h3>envima</h3><p class="what">Ökobilanzen (LCA) für den Mittelstand</p><p>Seit zwei Jahren an ihrer Seite: vom Produkttest über Strategie-Runden und Treffen bis zu Förderung, Beteiligungen und Bankterminen.</p><figure class="cf"><img src="assets/img/envima-bloom.jpg" alt="Flyer von envima zum Produkt bloom mit den Logos der Unterstützer, darunter jotor" loading="lazy" width="900" height="979"><figcaption><b>Mit an Bord:</b> Auf dem bloom-Flyer von envima steht jotor unter „Unterstützt und begleitet durch“.</figcaption></figure><p class="cp">Kontakt: Nicola</p><p class="lk"><a href="https://envima.de/" target="_blank" rel="noopener">envima.de →</a></p></div>
+<div class="card cust"><h3>The Oater</h3><p class="what">Frischer Haferdrink vor Ort</p><p>Vom Stücklistenaufbau bis zu den Sourcing-Schritten haben wir übernommen.</p><figure class="cf"><img src="assets/img/oater-maschine.jpg" alt="Die Barista-Maschine von The Oater auf einem Messestand" loading="lazy" width="899" height="900"><figcaption><b>Live dabei:</b> die Oater-Maschine auf dem SOA Bonn 2024.</figcaption></figure><blockquote class="tq"><p>„Uns war nicht bewusst, wie viel Arbeit das am Ende ist: 50 Geräte im Eigenbau – oder 50 Geräte extern, in einer Qualität, die auch jemand anderes prüfen kann.“</p><cite>Benjamin · The Oater</cite></blockquote><p class="cp">Kontakt: Benjamin</p><p class="lk"><a href="https://www.oater.de/" target="_blank" rel="noopener">oater.de →</a></p></div>
+<div class="card cust"><h3>LymphDot</h3><p class="what">Lymphdrainage für zu Hause</p><p>Unser neuester Kunde – kennengelernt im Digital Hub Bonn, erste Gespräche laufen.</p><p class="cp">Kontakt: Seyed</p><p class="lk"><a href="https://lymphdot.de/" target="_blank" rel="noopener">lymphdot.de →</a></p></div>
+<div class="card cust"><h3>CUBE Systems</h3><p class="what">Mal ohne Hardware: Software-Plattformen</p><p>Sparringspartner für die Idee – und wir verbinden mit unserem Netzwerk.</p><p class="cp">Kontakt: Fabian</p><p class="lk"><a href="https://cubesystems.io/" target="_blank" rel="noopener">cubesystems.io →</a></p></div>
 </div></div></section>
 
 <section id="fuckups"><div class="wrap">
-<div class="split">
-<div><img class="ele onw" src="assets/img/Unbenannt-1.png" alt="Illustration: Kopf, aus dem eine Blume mit Zahnrad, Glühbirne und Stern wächst"></div>
-<div><p class="kicker">Der Elefant im Raum</p><h2>Founder Fuckups – we are talking about</h2>
-<p class="lead">Fehler passieren – in der Idee, im Prototyp, in der Serie. Wir reden offen darüber.</p>
-<ul class="fl"><li><span class="off">Fuckupnight – Vorträge &amp; Austausch <span class="soon">In Vorbereitung · Q1 2027</span></span></li><li><span class="off">Aufzählung unserer Fuckups <span class="soon">In Vorbereitung · Q1 2027</span></span></li><li><span class="off">Lessons learned <span class="soon">In Vorbereitung · Q1 2027</span></span></li><li><a href="#fuckup-melden" class="openf">Eigenen Fuckup melden <span>→</span></a></li></ul></div>
-</div>
+<div class="fhead"><div><p class="kicker">Der Elefant im Raum</p><h2>Founder Fuckups</h2><p class="lead">Fehler passieren – in der Idee, im Prototyp, in der Serie. Wir reden offen darüber.</p></div><a href="#fuckup-melden" class="btn openf">Eigenen Fuckup melden →</a></div>
 <div class="board">
 <h3>Die Fuckup-Wand</h3>
 <div class="wall" id="wall"></div>
@@ -599,34 +607,14 @@ header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var
 </div>
 </div></section>
 
-<section class="panel" id="news"><div class="wrap">
-<p class="kicker">News · Schlagwörter</p><h2>Frisch aus der Schmiede</h2>
-<div class="chips"><span class="hot">Produktion</span><span class="hot">Serie</span><span class="hot">Förderung</span><span class="hot">Netzwerk</span><span>Fuckups</span><span>Prototyp</span><span>Hardware</span><span>Startups</span></div>
-<div class="cards c3">
-<div class="card"><p class="kicker" style="margin:0">News</p><h3>Produktschmiede: unser PDF</h3><p>Vom Konzept zur Kommerzialisierung – unser Ansatz als PDF zum Download.</p><p><a href="assets/Produktschmiede-Production-Rebels.pdf" download><b>PDF herunterladen →</b></a></p></div>
-<div class="card"><p class="kicker" style="margin:0">News</p><h3>Neues aus dem Netzwerk</h3><p>Termine aus der Region Bonn/Rheinbach:</p>
-<ul class="ev" id="ev">
-<li data-end="2026-12-02T10:30"><span class="d">Mi 02.12.2026 · 9:30 Uhr</span><b>Startup X Community Breakfast</b>Digital Hub, CITYHUB Bonn</li>
-<li data-end="2026-12-11T20:00"><span class="d">Fr 11.12.2026 · 17:00 Uhr</span><b>Weihnachtsfeier „Happy HUBsmas“</b>Digital Hub, CITYHUB Bonn</li>
-<li data-end="2027-01-26T20:00"><span class="d">Di 26.01.2027 · 17:00 Uhr</span><b>Digital Health Meetup</b>Digital Hub, CITYHUB Bonn</li>
-<li data-end="2027-03-04T20:00"><span class="d">Do 04.03.2027 · 12:00 Uhr</span><b>Female Founders Venture Summit 2027</b>Digital Hub, CITYHUB Bonn</li>
-<li><span class="d">Jeden 1. Mittwoch im Monat</span><b>Startup X Community Breakfast</b>Digital Hub / LevelHub, CITYHUB Bonn</li>
-</ul>
-<p style="font-size:13.5px">Alle Termine: <a href="https://www.digitalhub.de/events/eventkalender-intern" target="_blank" rel="noopener"><b>Digital Hub &amp; LevelHub Bonn</b></a> · <a href="https://www.wfeg-rheinbach.de/aktuelles/veranstaltungen" target="_blank" rel="noopener"><b>WFEG Rheinbach</b></a></p></div>
-<div class="card"><p class="kicker" style="margin:0">News</p><h3>Fuckup des Monats: Mehr KI-Piloten als die Lufthansa</h3><p>Termin hier, Netzwerktreffen da, noch ein KI-Pilotprojekt obendrauf. Am Ende hatte ich mehr KI-Piloten am Laufen, als die Lufthansa Piloten in der Luft hat – aber keinen klaren Kurs. Viel Bewegung, wenig Fortschritt.</p><p><b style="color:var(--ink)">Meine Lehre:</b> Erst das Ziel festlegen, dann entscheiden, welcher Termin und welches Projekt darauf einzahlt. Alles andere ist Zeit ohne Fokus.</p><p style="color:var(--ink);font-weight:700">– Jörg</p><p><a href="#fuckups"><b>Mehr Fuckups →</b></a></p></div>
-</div></div></section>
 
 
 
 
-<section id="partner"><div class="wrap center">
-<p class="kicker">Partner &amp; Netzwerk</p><h2>Ein Netzwerk, das fördert</h2>
-<p class="lead">Wir sind ein neu gegründetes Netzwerk aus Unternehmen der Hardwareentwicklung und -produktion. Die Förderung mehrerer Startups ist möglich. Unsere Partner in der Region:</p>
-<div class="prt">
-<div class="card"><h3>Digital Hub Bonn · LevelHub</h3><p>Startup-Hub in Bonn. Besonders eng verbunden sind wir mit dem LevelHub – dem Wachstumsprogramm, das Startups zwölf Monate lang auf dem Weg zum Scale-up begleitet.</p><p><a href="https://www.digitalhub.de/" target="_blank" rel="noopener"><b>digitalhub.de →</b></a></p></div>
-<div class="card"><h3>WFEG Rheinbach</h3><p>Die Wirtschaftsförderung der Stadt Rheinbach – Ansprechpartner für Unternehmen, Gründer und Investoren und Betreiber des Gründer- und Technologiezentrums (GTZ).</p><p><a href="https://www.wfeg-rheinbach.de/" target="_blank" rel="noopener"><b>wfeg-rheinbach.de →</b></a></p></div>
-</div>
-</div></section>
+
+
+
+
 
 <section id="faq"><div class="wrap">
 <div class="center"><p class="kicker">Häufige Fragen</p><h2>Kurz erklärt</h2></div>
@@ -640,10 +628,32 @@ header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var
 </div>
 </div></section>
 
+<section class="panel" id="partner"><div class="wrap">
+<div class="center"><p class="kicker">Netzwerk &amp; Termine</p><h2>Ein Netzwerk, das fördert</h2>
+<p class="lead">Unsere Partner in der Region – und wo du uns triffst.</p></div>
+<div class="nt" id="news">
+<div class="ntp">
+<div class="card"><h3>Digital Hub Bonn · LevelHub</h3><p>Startup-Hub in Bonn. Besonders eng verbunden sind wir mit dem LevelHub – dem Wachstumsprogramm, das Startups zwölf Monate lang auf dem Weg zum Scale-up begleitet.</p><p><a href="https://www.digitalhub.de/" target="_blank" rel="noopener"><b>digitalhub.de →</b></a></p></div>
+<div class="card"><h3>WFEG Rheinbach</h3><p>Die Wirtschaftsförderung der Stadt Rheinbach – Ansprechpartner für Unternehmen, Gründer und Investoren und Betreiber des Gründer- und Technologiezentrums (GTZ).</p><p><a href="https://www.wfeg-rheinbach.de/" target="_blank" rel="noopener"><b>wfeg-rheinbach.de →</b></a></p></div>
+</div>
+<div class="card ntt"><h3>Nächste Treffen</h3><ul class="ev" id="ev">
+<li data-end="2026-12-02T10:30"><span class="d">Mi 02.12.2026 · 9:30 Uhr</span><b>Startup X Community Breakfast</b>Digital Hub, CITYHUB Bonn</li>
+<li data-end="2026-12-11T20:00"><span class="d">Fr 11.12.2026 · 17:00 Uhr</span><b>Weihnachtsfeier „Happy HUBsmas“</b>Digital Hub, CITYHUB Bonn</li>
+<li data-end="2027-01-26T20:00"><span class="d">Di 26.01.2027 · 17:00 Uhr</span><b>Digital Health Meetup</b>Digital Hub, CITYHUB Bonn</li>
+<li data-end="2027-03-04T20:00"><span class="d">Do 04.03.2027 · 12:00 Uhr</span><b>Female Founders Venture Summit 2027</b>Digital Hub, CITYHUB Bonn</li>
+<li><span class="d">Jeden 1. Mittwoch im Monat</span><b>Startup X Community Breakfast</b>Digital Hub / LevelHub, CITYHUB Bonn</li>
+</ul><p class="more"><a href="https://www.digitalhub.de/events/eventkalender-intern" target="_blank" rel="noopener">Alle Termine: Digital Hub &amp; LevelHub →</a> · <a href="https://www.wfeg-rheinbach.de/aktuelles/veranstaltungen" target="_blank" rel="noopener">WFEG Rheinbach →</a></p>
+<p class="pdf"><b>Zum Mitnehmen:</b> <a href="assets/Produktschmiede-Production-Rebels.pdf" download>Produktschmiede als PDF →</a></p></div>
+</div>
+</div></section>
+
+
+
 <section class="band y center" id="kontakt"><div class="wrap">
 <p class="kicker">Kontakt</p>
 <h2>Kontaktier uns noch heute</h2>
 <p class="lead">Direkter Austausch, keine Aktenberge. Reservier dir gerne 20 Minuten – Termin nach Absprache.</p>
+<p style="margin-top:22px"><a class="btn dark" href="#anfrage">Erstgespräch anfragen</a></p>
 <p style="margin-top:20px"><a class="big" href="mailto:productionrebels@wojcon.de">E-Mail: productionrebels@wojcon.de</a><br><a class="big" href="tel:+4922892669692">Telefon: 0228 – 92669692</a></p>
 <p style="margin-top:10px">Wolbersacker 10 · 53359 Rheinbach · Lokales Büro: Bonn</p>
 <p style="margin-top:22px"><a class="btn li" href="https://www.linkedin.com/company/production-rebels" target="_blank" rel="noopener">Folge uns auf LinkedIn →</a></p>
@@ -674,7 +684,7 @@ header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var
 <footer><div class="wrap">
 <div class="g">
 <div><img src="assets/img/Logo-weiss.png" alt="Production Rebels" style="height:44px;width:auto;margin-bottom:16px"><h4>Mach deine Startup-Idee zur Realität!</h4><p>Vom Prototyp zur Serie – Serienproduktion für Hardware-Startups.</p><p style="margin-top:12px">Production Rebels ist ein Angebot von <a href="https://www.wojcon.de/" target="_blank" rel="noopener"><b>WOJcon Consulting</b></a>.</p></div>
-<div><h4>Production Rebels</h4><p><a href="#netzwerk">Über</a><br><a href="#unterstuetzung">Unterstützung</a><br><a href="#kontakt">Kontakt</a></p></div>
+<div><h4>Production Rebels</h4><p><a href="#weg">So läuft’s</a><br><a href="#unterstuetzung">Unterstützung</a><br><a href="#kontakt">Kontakt</a></p></div>
 <div><h4>WOJcon Netzwerk</h4><p><a href="https://www.wojcon.de/" target="_blank" rel="noopener">WOJcon Consulting</a><br><a href="https://timwood.de/" target="_blank" rel="noopener">TIMWOOD</a></p></div>
 </div>
 <div class="fb"><nav aria-label="Rechtliches"><a href="#impressum">Impressum</a><a href="#datenschutz">Datenschutz</a><a href="https://www.linkedin.com/company/production-rebels" target="_blank" rel="noopener">LinkedIn</a></nav><span>© <span id="y">2026</span> WOJcon Consulting · Based on Studio Schni 2020 – pimped by WOJcon 2026</span></div>
@@ -721,7 +731,7 @@ T.emp={t:"Erstmuster-Prüfbericht: Passt das erste Teil?",init(){this.r=[{m:"Lä
  bind(){body.oninput=e=>{const t=e.target;if(t.dataset.f){this.r[t.dataset.i][t.dataset.f]=t.value;this.calc()}};body.onclick=e=>{if(e.target.matches("[data-add]")){this.r.push({m:"",s:"",t:"",i:""});render()}const d=e.target.closest("[data-del]");if(d){this.r.splice(+d.dataset.del,1);render()}};this.calc()}};
 let cur=null;
 function render(){body.innerHTML=cur.html();cur.bind()}
-document.querySelectorAll(".tbtn").forEach(b=>b.addEventListener("click",()=>{cur=T[b.dataset.tool];if(!cur.started){cur.init();cur.started=true}ttl.textContent=cur.t;render();
+document.querySelectorAll(".tbtn").forEach(b=>b.addEventListener("click",()=>{cur=T[b.dataset.tool];dlg.dataset.st=b.dataset.st||"";if(!cur.started){cur.init();cur.started=true}ttl.textContent=cur.t;render();
  if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","")}));
 document.getElementById("toolx").addEventListener("click",()=>dlg.close?dlg.close():dlg.removeAttribute("open"));
 dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
@@ -778,10 +788,9 @@ var f=document.getElementById("chat"),m=document.getElementById("chatmsg"),ta=do
     if(m.success){form.reset();msg.textContent="Danke! Wir schauen kurz drüber und hängen deinen Fuckup dann an die Wand."}else{fail()}})
   }).catch(fail)})})();
 ta.addEventListener("focus",function(){f.classList.add("open")});ta.addEventListener("input",function(){f.classList.add("open")});
-function phase(ph){document.querySelectorAll("#qr button").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-ph")===ph)});
+function phase(ph){document.querySelectorAll(".stu").forEach(function(s){var b=s.querySelector(".here");s.classList.toggle("sel",!!b&&b.getAttribute("data-ph")===ph)});var pb=document.getElementById("phbub");if(pb)pb.textContent="Du stehst bei: "+ph+". Erzähl kurz, worum es geht – wir melden uns.";
  ta.value="Ich stehe gerade bei: "+ph+" – ";f.classList.add("open")}
-document.querySelectorAll("#qr button").forEach(function(b){b.addEventListener("click",function(){phase(b.getAttribute("data-ph"));ta.focus();var v=ta.value;ta.setSelectionRange(v.length,v.length)})});
-document.querySelectorAll(".here").forEach(function(b){b.addEventListener("click",function(){phase(b.getAttribute("data-ph"));document.getElementById("netzwerk").scrollIntoView({behavior:"smooth"});setTimeout(function(){ta.focus({preventScroll:true})},600)})});
+document.querySelectorAll(".here").forEach(function(b){b.addEventListener("click",function(){phase(b.getAttribute("data-ph"));document.getElementById("anfrage").scrollIntoView({behavior:"smooth"});setTimeout(function(){ta.focus({preventScroll:true})},600)})});
 document.getElementById("toChat").addEventListener("click",function(){setTimeout(function(){ta.focus({preventScroll:true})},600)});
 var st4=document.getElementById("st4");
 if("IntersectionObserver" in window){new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){st4.classList.add("on");o.disconnect()}})},{threshold:.35}).observe(st4)}else{st4.classList.add("on")}
