@@ -476,6 +476,13 @@ header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var
 .roles{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:900px;margin:34px auto 10px}
 .role{background:var(--card);border-radius:14px;padding:22px 24px;box-shadow:var(--shadow);border-top:6px solid var(--y)}.role.rb{border-top-color:var(--purple)}.role h3{margin-bottom:4px}.role p:last-child{color:var(--muted);font-size:15px}
 @media(max-width:960px){.roles{grid-template-columns:1fr}}
+#kontakt{padding-block:44px}
+.kgrid{display:grid;grid-template-columns:170px minmax(0,1fr);gap:40px;align-items:center;max-width:900px}
+.khead{width:100%;height:auto}
+#kontakt h2{margin-bottom:6px}
+.kl{margin-top:14px;font-weight:700;font-size:18px;line-height:1.6}.kl a{color:#000;text-decoration:none;border-bottom:2px solid rgba(0,0,0,.25)}.kl span{font-weight:400;font-size:15px}.kl .ktel{white-space:nowrap}.kl br.mb{display:none}
+.kb{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+@media(max-width:600px){.kl .sep{display:none}.kl br.mb{display:inline}.kgrid{grid-template-columns:1fr;gap:18px;text-align:center}.khead{width:120px;margin:0 auto}.kb{justify-content:center}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -513,7 +520,7 @@ header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var
 <p class="kicker">Erstgespräch</p>
 <h2>Erzähl uns, wo du stehst</h2>
 <p class="lead">20 Minuten – telefonisch, per Video oder persönlich, Termin nach Absprache. Keine Aktenberge, keine Bindung, keine Anteile.</p>
-<p class="alt">Lieber direkt? <a href="mailto:productionrebels@wojcon.de">productionrebels@wojcon.de</a> · <a href="tel:+4922892669692">0228 – 92669692</a></p>
+<p class="alt">Lieber direkt? <a href="mailto:productionrebels@wojcon.de">productionrebels@wojcon.de</a><span class="sep"> · </span><br class="mb"><a href="tel:+4922892669692">0228 – 92669692</a></p>
 </div>
 <form class="chat" id="chat" novalidate action="https://api.web3forms.com/submit" method="POST">
 <div class="hd"><i></i>Production Rebels<small>Erstgespräch · wir melden uns zeitnah</small></div>
@@ -656,20 +663,21 @@ header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var
 
 
 
-<section class="band y center" id="kontakt"><div class="wrap">
+<section class="band y" id="kontakt"><div class="wrap kgrid">
+<img class="khead" src="assets/img/Unbenannt-1.png" alt="Production Rebels: Kopf, aus dem eine Blume mit Zahnrad, Glühbirne und Stern wächst">
+<div>
 <p class="kicker">Kontakt</p>
 <h2>Kontaktier uns noch heute</h2>
 <p class="lead">Direkter Austausch, keine Aktenberge. Reservier dir gerne 20 Minuten – Termin nach Absprache.</p>
-<p style="margin-top:22px"><a class="btn dark" href="#anfrage">Erstgespräch anfragen</a></p>
-<p style="margin-top:20px"><a class="big" href="mailto:productionrebels@wojcon.de">E-Mail: productionrebels@wojcon.de</a><br><a class="big" href="tel:+4922892669692">Telefon: 0228 – 92669692</a></p>
-<p style="margin-top:10px">Wolbersacker 10 · 53359 Rheinbach · Lokales Büro: Bonn</p>
-<p style="margin-top:22px"><a class="btn li" href="https://www.linkedin.com/company/production-rebels" target="_blank" rel="noopener">Folge uns auf LinkedIn →</a></p>
+<p class="kl"><a href="mailto:productionrebels@wojcon.de">productionrebels@wojcon.de</a><span class="sep"> · </span><br class="mb"><a href="tel:+4922892669692" class="ktel">0228 – 92669692</a><br><span>Wolbersacker 10 · 53359 Rheinbach · Lokales Büro: Bonn</span></p>
+<p class="kb"><a class="btn dark" href="#anfrage">Erstgespräch anfragen</a><a class="btn li" href="https://www.linkedin.com/company/production-rebels" target="_blank" rel="noopener">Folge uns auf LinkedIn →</a></p>
+</div>
 </div></section>
 
 <section id="rechtliches" class="legal" hidden><div class="wrap">
 <div id="impressum" class="lpanel" hidden><button type="button" class="lx" data-x>Schließen ×</button><h1>Impressum</h1>
 <p><strong>WOJcon Consulting</strong><br>Wolbersacker 10<br>D-53359 Rheinbach<br>Lokales Büro: Bonn</p>
-<p>Telefon: <a href="tel:+4922892669692">0228 – 92669692</a><br>E-Mail: <a href="mailto:kontakt@wojcon.de">kontakt@wojcon.de</a> (Rebels: <a href="mailto:productionrebels@wojcon.de">productionrebels@wojcon.de</a>)</p>
+<p>Telefon: <a href="tel:+4922892669692" class="ktel">0228 – 92669692</a><br>E-Mail: <a href="mailto:kontakt@wojcon.de">kontakt@wojcon.de</a> (Rebels: <a href="mailto:productionrebels@wojcon.de">productionrebels@wojcon.de</a>)</p>
 <p>Vertretungsberechtigt: Jörg Wojtun (Geschäftsführer)<br>Umsatzsteuer-Identifikationsnummer gemäß § 27 a UStG: DE330651668</p>
 <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2><p>Jörg Wojtun, Anschrift wie oben.</p>
 </div>
