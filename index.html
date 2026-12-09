@@ -472,6 +472,10 @@ header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var
 .tool[data-st=s1] .th{border-top:6px solid var(--y)}.tool[data-st=s2] .th{border-top:6px solid var(--r)}.tool[data-st=s3] .th{border-top:6px solid var(--v)}.tool[data-st=s4] .th{border-top:6px solid var(--b)}
 @media(max-width:960px){.foe,.newsrow{grid-template-columns:1fr}.ask{margin-top:40px}}
 @media(max-width:600px){.st4{grid-template-columns:1fr;gap:14px}.stu{display:grid;grid-template-columns:72px minmax(0,1fr);column-gap:14px;text-align:left;align-items:start;padding:16px}.stu .ico{width:72px;height:72px;grid-row:1/span 4}.stu .ico img{max-width:62px;max-height:54px}.stu .qty,.stu h3,.stu p,.stu .sa{grid-column:2}.stu .qty{margin-top:0}.stu h3{margin-top:2px;font-size:20px}.stu p{max-width:none;font-size:14.5px}.stu .sa{flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px 14px;padding-top:10px}.stu .here{min-height:40px;padding:6px 14px;font-size:13px}.ask{padding:22px 16px}}
+.soft-sw{margin-top:10px;font-style:italic;color:var(--purple);font-weight:600}
+.roles{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:900px;margin:34px auto 10px}
+.role{background:var(--card);border-radius:14px;padding:22px 24px;box-shadow:var(--shadow);border-top:6px solid var(--y)}.role.rb{border-top-color:var(--purple)}.role h3{margin-bottom:4px}.role p:last-child{color:var(--muted);font-size:15px}
+@media(max-width:960px){.roles{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -484,8 +488,9 @@ header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var
 <main>
 <section class="hero" id="start"><div class="wrap grid">
 <div>
-<div><h1>Starte in die Serienproduktion<br>mit deiner Produktidee</h1>
-<p class="lead">Dein Prototyp läuft? Dann bringen wir Gummi auf die Straße – mit <b>Rebels</b>, die selbst produziert haben und wissen, wo es in der Serie hakt.</p></div>
+<div><p class="kicker">Vom Prototyp in die Serie</p><h1>Einmal bauen kann jeder.</h1>
+<p class="lead">Wir machen es für dich serienreif: <b>saubere Zeichnung, sicherer Einkauf, wiederholbare Qualität.</b> Mit <b>Rebels</b>, die selbst produziert haben und wissen, wo es in der Serie hakt.</p>
+<p class="soft-sw">Und deine Software bringen wir auch noch in die Werkhallen.</p></div>
 <div class="btns"><a class="btn pur" href="#anfrage" id="toChat">Erstgespräch anfragen</a><a class="btn lin" href="https://www.linkedin.com/company/production-rebels" target="_blank" rel="noopener" aria-label="Folge uns auf LinkedIn" title="Folge uns auf LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zm7 0h3.8v1.5h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4z"/></svg></a></div>
 </div>
 <div class="art"><img class="onw" src="assets/img/Unbenannt-1.png" alt="Illustration: Kopf, aus dem eine Blume mit Zahnrad, Glühbirne und Stern wächst"></div>
@@ -529,6 +534,7 @@ header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var
 <section class="rebels" id="rebels"><div class="wrap">
 <div class="center"><p class="kicker">Die Rebels</p><h2>Viele Rebels, jeder mit seiner Stärke</h2>
 <p class="lead">Hinter Production Rebels steht kein einzelner Berater, sondern ein Netzwerk aus Leuten, die es selbst machen. Für jede Baustelle holen wir den passenden Rebel dazu.</p></div>
+<div class="roles"><div class="role"><p class="kicker">Founder</p><h3>Du hast einen Prototyp</h3><p>Hardware oder Software – du willst damit in die Serie und in die Industrie.</p></div><div class="role rb"><p class="kicker">Rebels</p><h3>Wir haben die Leute dafür</h3><p>Helfer aus dem Netzwerk, jeder mit einer Stärke. Rebels helfen Foundern.</p></div></div>
 <p class="ph-note">Die Gesichter dazu lernst du auf dem Weg kennen – genau dann, wenn du sie brauchst.</p>
 <div class="rgrid">
 <div class="rb-card"><h3>Design-Rebel</h3><p>Macht aus deinem Prototyp ein Produkt, das sich gut bauen lässt.</p></div>
@@ -549,6 +555,7 @@ header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var
 <li><b>Deine Produktionsidee challengen</b>, bevor Geld verbrannt wird.</li>
 </ul></div>
 </div></section>
+
 
 <dialog class="tool" id="tool" aria-labelledby="tooltitle"><div class="th"><h3 id="tooltitle"></h3><button type="button" class="tx" id="toolx" aria-label="Schließen">×</button></div><div id="toolbody"></div><p class="tf">Kleines Werkzeug, große Fragen? <a href="https://www.wojcon.de/" target="_blank" rel="noopener"><b>Sprich mit WOJcon Consulting →</b></a></p></dialog>
 
@@ -620,7 +627,7 @@ header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var
 <div class="center"><p class="kicker">Häufige Fragen</p><h2>Kurz erklärt</h2></div>
 <div class="fqs">
 <details class="fq"><summary>Was ist Production Rebels?</summary><p>Production Rebels ist ein Netzwerk aus Unternehmen und Fachleuten der Hardware-Entwicklung und -Produktion – den „Rebels“. Gemeinsam bringen wir Hardware-Startups vom Prototyp in die Serienproduktion. Production Rebels ist ein Angebot von WOJcon Consulting aus Rheinbach bei Bonn.</p></details>
-<details class="fq"><summary>Für wen ist das Angebot?</summary><p>Für Gründerinnen und Gründer mit einem physischen Produkt – egal ob du bei der Idee, beim Prototyp, in der Vorserie oder schon in der Serie stehst. Unser Schwerpunkt ist die Region Bonn und Umgebung.</p></details>
+<details class="fq"><summary>Für wen ist das Angebot?</summary><p>Für Gründerinnen und Gründer mit einem physischen Produkt – egal ob du bei der Idee, beim Prototyp, in der Vorserie oder schon in der Serie stehst. Und für Software-Startups, die in die Industrie wollen: Wir bringen dich in die Werkhallen. Unser Schwerpunkt ist die Region Bonn und Umgebung.</p></details>
 <details class="fq"><summary>Wobei helft ihr konkret?</summary><p>Wir bauen mit dir Stückliste und Fertigungszeichnungen auf, finden passende Lieferanten, testen Prototypen und analysieren Fehler, planen die Fertigung und bringen dich mit Rebels aus Design, Zerspanung, Vorrichtungsbau, 3D-Druck und Serienmontage zusammen.</p></details>
 <details class="fq"><summary>Warum ist der Schritt von 1 auf 100 Stück so schwer?</summary><p>Ein Prototyp lässt sich selbst bauen. Für 10, 100 oder 1.000 gleiche Geräte brauchst du Zeichnungen, Prüfmerkmale und Lieferanten, die wiederholbare Qualität liefern. Jeder dieser Schritte ist ein eigener Sprung – wir begleiten dich dabei.</p></details>
 <details class="fq"><summary>Muss ich Anteile abgeben oder mich langfristig binden?</summary><p>Nein. Du gibst keine Unternehmensanteile ab und gehst keine langfristige Bindung ein. Du bestimmst den Umfang der Zusammenarbeit.</p></details>
